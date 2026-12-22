@@ -1,0 +1,18 @@
+{
+ "name": "it0_centre",
+ "sem": "S1_068.tif",
+ "design": "it0",
+ "crop_px": [
+  996,
+  527,
+  2063,
+  1328
+ ],
+ "um_per_px_horizontal": 0.674479,
+ "tilt_deg": 30.0,
+ "levels": [
+  4.0,
+  249.0
+ ],
+ "note": "SEM of the printed chip, cropped and level-stretched only"
+}

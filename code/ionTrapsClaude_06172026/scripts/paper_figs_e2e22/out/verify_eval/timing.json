@@ -1,0 +1,31 @@
+{
+ "doc": "per-iteration wall time of the campaigns (metrics.csv t_iter, Lambda driver) and the breakdown printed in log.txt",
+ "runs": {
+  "E2E23B2": {
+   "n": 200,
+   "median_s": 77.2957216501236,
+   "mean_s": 78.7959681046009,
+   "total_h": 4.377553783588939,
+   "breakdown_median_s": {
+    "t_obj": 20.81208646297455,
+    "fab_t_s": 25.260836720466614,
+    "jn_t_s": 5.4259032011032104,
+    "tie_t_s": 2.860917568206787
+   },
+   "bem_forward_solves_per_iteration": 1.0
+  },
+  "E2E23R": {
+   "n": 200,
+   "median_s": 87.49432718753815,
+   "mean_s": 99.99476994872093,
+   "total_h": 5.555264997151163,
+   "breakdown_median_s": {
+    "t_obj": 22.808826208114624,
+    "fab_t_s": 29.108073830604553,
+    "jn_t_s": 8.265596508979797,
+    "tie_t_s": 3.4843146800994873
+   },
+   "bem_forward_solves_per_iteration": 0.72
+  }
+ }
+}

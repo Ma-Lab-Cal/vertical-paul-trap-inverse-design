@@ -1,0 +1,116 @@
+{
+ "label": "E2E23B2_it199",
+ "run_dir": "../runs_anh/E2E23B2",
+ "it": 199,
+ "loop_control_points": 58,
+ "z_range_um": [
+  30.0,
+  300.0000000000003
+ ],
+ "dev_limit_um": 0.1,
+ "crease_limit_deg": 1.0,
+ "verdict": "PASS",
+ "blades": [
+  {
+   "solid": 18,
+   "quadrant": 0,
+   "side_faces": 1,
+   "surface_types": {
+    "BSpline surface": 1
+   },
+   "edge_point_pairs": 408,
+   "max_crease_deg": 0.0,
+   "face_joins": 1,
+   "face_joins_with_crease_gt_1deg": 0,
+   "dev_um": {
+    "max_abs": 0.0567,
+    "p99": 0.025,
+    "min": -0.0567,
+    "max": 0.035
+   },
+   "worst_at_um": [
+    70.58,
+    65.44,
+    295.66
+   ],
+   "samples": 4316000
+  },
+  {
+   "solid": 19,
+   "quadrant": 1,
+   "side_faces": 1,
+   "surface_types": {
+    "BSpline surface": 1
+   },
+   "edge_point_pairs": 408,
+   "max_crease_deg": 0.0,
+   "face_joins": 1,
+   "face_joins_with_crease_gt_1deg": 0,
+   "dev_um": {
+    "max_abs": 0.0567,
+    "p99": 0.025,
+    "min": -0.0567,
+    "max": 0.035
+   },
+   "worst_at_um": [
+    -65.44,
+    70.58,
+    295.66
+   ],
+   "samples": 4316000
+  },
+  {
+   "solid": 20,
+   "quadrant": 2,
+   "side_faces": 1,
+   "surface_types": {
+    "BSpline surface": 1
+   },
+   "edge_point_pairs": 408,
+   "max_crease_deg": 0.0,
+   "face_joins": 1,
+   "face_joins_with_crease_gt_1deg": 0,
+   "dev_um": {
+    "max_abs": 0.0567,
+    "p99": 0.025,
+    "min": -0.0567,
+    "max": 0.035
+   },
+   "worst_at_um": [
+    -70.58,
+    -65.44,
+    295.66
+   ],
+   "samples": 4316000
+  },
+  {
+   "solid": 21,
+   "quadrant": 3,
+   "side_faces": 1,
+   "surface_types": {
+    "BSpline surface": 1
+   },
+   "edge_point_pairs": 408,
+   "max_crease_deg": 0.0,
+   "face_joins": 1,
+   "face_joins_with_crease_gt_1deg": 0,
+   "dev_um": {
+    "max_abs": 0.0567,
+    "p99": 0.025,
+    "min": -0.0567,
+    "max": 0.035
+   },
+   "worst_at_um": [
+    65.44,
+    -70.58,
+    295.66
+   ],
+   "samples": 4316000
+  }
+ ],
+ "max_abs_dev_um": 0.0567,
+ "max_crease_deg": 0.0,
+ "side_faces": [
+  1
+ ]
+}

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "vertical-paul-trap-inverse-design: code and data for the end-to-end inverse design of 3D printed micro ion traps for quantum computing"
+type: software
+license: MIT
+repository-code: "https://github.com/Ma-Lab-Cal/vertical-paul-trap-inverse-design"
+date-released: "2026-12-21"
+authors:
+  - given-names: Nathaniel
+    family-names: Morrison
+  - given-names: Kento
+    family-names: Taniguchi
+  - given-names: Xujia
+    family-names: He
+  - given-names: Hartmut
+    family-names: Häffner
+  - given-names: Eric Y.
+    family-names: Ma
+preferred-citation:
+  type: article
+  title: "End-to-end inverse design of 3D printed micro ion traps for quantum computing"
+  year: 2026
+  authors:
+    - given-names: Nathaniel
+      family-names: Morrison
+    - given-names: Kento
+      family-names: Taniguchi
+    - given-names: Abhinav
+      family-names: Parakh
+    - given-names: Xujia
+      family-names: He
+    - given-names: Nathaniel Q.
+      family-names: Burdick
+    - given-names: Xiaoxing
+      family-names: Xia
+    - given-names: Hartmut
+      family-names: Häffner
+    - given-names: Eric Y.
+      family-names: Ma

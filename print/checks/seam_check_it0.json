@@ -1,0 +1,41 @@
+{
+ "label": "it0",
+ "rules": {
+  "R_C_um": 1.0,
+  "D_CRACK_um": 1.0,
+  "A_HOLE_um2": 500.0,
+  "offsets_um": [
+   -0.3,
+   0.3,
+   1.0,
+   2.0,
+   3.0,
+   5.0,
+   7.5,
+   10.0,
+   15.0,
+   20.0,
+   30.0,
+   40.0
+  ],
+  "TOL_STRAIGHT_um": 0.3,
+  "TOL_JUMP_um": 1.0,
+  "D_NECK_um": 10.0
+ },
+ "findings": {
+  "layout": [],
+  "stl": []
+ },
+ "layout": {
+  "file": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/tapeout/work_11082026_it0print/it0/layout_it0.wkt.json",
+  "bodies": 25,
+  "trenches_tracked": 32
+ },
+ "ripple_checked": true,
+ "stl": {
+  "file": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/tapeout/work_11082026_it0print/checks/seam/sections_it0.json",
+  "top_polygons": 25,
+  "trenches_tracked": 32
+ },
+ "verdict": "PASS"
+}

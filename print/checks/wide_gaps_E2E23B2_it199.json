@@ -1,0 +1,376 @@
+{
+ "label": "E2E23B2_it199",
+ "run": "E2E23B2",
+ "it": 199,
+ "pixel_um": 0.25,
+ "rule_max_um": 12.0,
+ "closed_wkt": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/runs_anh/E2E23B2/closed_it199.wkt.json",
+ "cb_lip_trim_um": "8.6",
+ "raster_wide_um2": 2359.75,
+ "raster_spots": 16,
+ "violating_spots": 16,
+ "violating_um2": 2264.2700000000004,
+ "max_width_um": 12.946652080640666,
+ "orbits": [
+  {
+   "letter": "A",
+   "copies": 4,
+   "violation": true,
+   "max_width_um": 12.946652080640666,
+   "area_gt12_um2_each": 145.51250000000002,
+   "rep_center_um": [
+    21.506141244340693,
+    101.88042088137007
+   ],
+   "walls": [
+    "OUT1",
+    "IN1",
+    "RF0"
+   ],
+   "members": [
+    {
+     "center_um": [
+      -21.505956311972113,
+      -101.87980837641521
+     ],
+     "max_width_um": 12.946323809459624,
+     "area_gt12_um2": 151.1875,
+     "touches": [
+      "IN3",
+      "OUT3",
+      "RF2"
+     ],
+     "raw": [
+      "OUT3",
+      "IN3",
+      "RF2"
+     ]
+    },
+    {
+     "center_um": [
+      101.88004657998681,
+      -21.50585993938148
+     ],
+     "max_width_um": 12.946493842339867,
+     "area_gt12_um2": 151.1875,
+     "touches": [
+      "IN0",
+      "OUT0",
+      "RF3"
+     ],
+     "raw": [
+      "OUT0",
+      "IN0",
+      "RF3"
+     ]
+    },
+    {
+     "center_um": [
+      -101.88027395967966,
+      21.506047025840594
+     ],
+     "max_width_um": 12.946652080640666,
+     "area_gt12_um2": 151.1875,
+     "touches": [
+      "IN2",
+      "OUT2",
+      "RF1"
+     ],
+     "raw": [
+      "OUT2",
+      "IN2",
+      "RF1"
+     ]
+    },
+    {
+     "center_um": [
+      21.506141244340693,
+      101.88042088137007
+     ],
+     "max_width_um": 12.946358237259842,
+     "area_gt12_um2": 151.1875,
+     "touches": [
+      "IN1",
+      "OUT1",
+      "RF0"
+     ],
+     "raw": [
+      "OUT1",
+      "IN1",
+      "RF0"
+     ]
+    }
+   ]
+  },
+  {
+   "letter": "B",
+   "copies": 4,
+   "violation": true,
+   "max_width_um": 12.900778328097148,
+   "area_gt12_um2_each": 144.20250000000001,
+   "rep_center_um": [
+    12.403707212978045,
+    58.81136567112989
+   ],
+   "walls": [
+    "IN1",
+    "RF0",
+    "CENTER"
+   ],
+   "members": [
+    {
+     "center_um": [
+      -12.403707212978045,
+      -58.81136567112989
+     ],
+     "max_width_um": 12.900778328097148,
+     "area_gt12_um2": 152.6875,
+     "touches": [
+      "BASE (centre box)",
+      "IN3",
+      "RF2"
+     ],
+     "raw": [
+      "IN3",
+      "RF2",
+      "CENTER"
+     ]
+    },
+    {
+     "center_um": [
+      58.81121115183924,
+      -12.40388078155229
+     ],
+     "max_width_um": 12.900565316538195,
+     "area_gt12_um2": 152.6875,
+     "touches": [
+      "BASE (centre box)",
+      "IN0",
+      "RF3"
+     ],
+     "raw": [
+      "IN0",
+      "RF3",
+      "CENTER"
+     ]
+    },
+    {
+     "center_um": [
+      -58.811440543192255,
+      12.403749501999938
+     ],
+     "max_width_um": 12.900692939542845,
+     "area_gt12_um2": 152.6875,
+     "touches": [
+      "BASE (centre box)",
+      "IN2",
+      "RF1"
+     ],
+     "raw": [
+      "IN2",
+      "RF1",
+      "CENTER"
+     ]
+    },
+    {
+     "center_um": [
+      12.403707212978045,
+      58.81136567112989
+     ],
+     "max_width_um": 12.900778328097148,
+     "area_gt12_um2": 152.6875,
+     "touches": [
+      "BASE (centre box)",
+      "IN1",
+      "RF0"
+     ],
+     "raw": [
+      "IN1",
+      "RF0",
+      "CENTER"
+     ]
+    }
+   ]
+  },
+  {
+   "letter": "C",
+   "copies": 4,
+   "violation": true,
+   "max_width_um": 12.84319046708734,
+   "area_gt12_um2_each": 140.85000000000002,
+   "rep_center_um": [
+    407.56540909629246,
+    307.62682483848874
+   ],
+   "walls": [
+    "IN0",
+    "GROUND_0",
+    "RF0"
+   ],
+   "members": [
+    {
+     "center_um": [
+      307.6309934088662,
+      -407.5680521539671
+     ],
+     "max_width_um": 12.84319046708734,
+     "area_gt12_um2": 140.5625,
+     "touches": [
+      "BASE",
+      "IN3",
+      "RF3"
+     ],
+     "raw": [
+      "IN3",
+      "GROUND_2",
+      "RF3"
+     ]
+    },
+    {
+     "center_um": [
+      -407.5653959201237,
+      -307.62672954612844
+     ],
+     "max_width_um": 12.837171842005592,
+     "area_gt12_um2": 140.5625,
+     "touches": [
+      "BASE",
+      "IN2",
+      "RF2"
+     ],
+     "raw": [
+      "IN2",
+      "GROUND_7",
+      "RF2"
+     ]
+    },
+    {
+     "center_um": [
+      407.56540909629246,
+      307.62682483848874
+     ],
+     "max_width_um": 12.837180658064003,
+     "area_gt12_um2": 140.5625,
+     "touches": [
+      "BASE",
+      "IN0",
+      "RF0"
+     ],
+     "raw": [
+      "IN0",
+      "GROUND_0",
+      "RF0"
+     ]
+    },
+    {
+     "center_um": [
+      -307.6266137443017,
+      407.5648554423126
+     ],
+     "max_width_um": 12.836910884625128,
+     "area_gt12_um2": 140.5625,
+     "touches": [
+      "BASE",
+      "IN1",
+      "RF1"
+     ],
+     "raw": [
+      "IN1",
+      "GROUND_5",
+      "RF1"
+     ]
+    }
+   ]
+  },
+  {
+   "letter": "D",
+   "copies": 4,
+   "violation": true,
+   "max_width_um": 12.693372624855133,
+   "area_gt12_um2_each": 135.50250000000003,
+   "rep_center_um": [
+    234.8173375335696,
+    314.6431777902762
+   ],
+   "walls": [
+    "OUT1",
+    "GROUND_3",
+    "RF0"
+   ],
+   "members": [
+    {
+     "center_um": [
+      -234.8180225046795,
+      -314.64297118610887
+     ],
+     "max_width_um": 12.693115142107532,
+     "area_gt12_um2": 145.5,
+     "touches": [
+      "BASE",
+      "OUT3",
+      "RF2"
+     ],
+     "raw": [
+      "OUT3",
+      "GROUND_4",
+      "RF2"
+     ]
+    },
+    {
+     "center_um": [
+      314.6431697724869,
+      -234.8175408162871
+     ],
+     "max_width_um": 12.693371228357815,
+     "area_gt12_um2": 145.5,
+     "touches": [
+      "BASE",
+      "OUT0",
+      "RF3"
+     ],
+     "raw": [
+      "OUT0",
+      "GROUND_1",
+      "RF3"
+     ]
+    },
+    {
+     "center_um": [
+      -314.6432199664617,
+      234.81773979311842
+     ],
+     "max_width_um": 12.693372624855133,
+     "area_gt12_um2": 145.5,
+     "touches": [
+      "BASE",
+      "OUT2",
+      "RF1"
+     ],
+     "raw": [
+      "OUT2",
+      "GROUND_6",
+      "RF1"
+     ]
+    },
+    {
+     "center_um": [
+      234.8173375335696,
+      314.6431777902762
+     ],
+     "max_width_um": 12.692964992396307,
+     "area_gt12_um2": 145.5,
+     "touches": [
+      "BASE",
+      "OUT1",
+      "RF0"
+     ],
+     "raw": [
+      "OUT1",
+      "GROUND_3",
+      "RF0"
+     ]
+    }
+   ]
+  }
+ ]
+}

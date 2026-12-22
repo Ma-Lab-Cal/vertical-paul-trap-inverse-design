@@ -1,0 +1,18 @@
+{
+ "tris": 1517810,
+ "verts": 758907,
+ "open_edges": 0,
+ "nonmanifold_edges": 0,
+ "same_direction_edges": 0,
+ "euler": 2,
+ "volume_um3": 85018780.15747204,
+ "min_dihedral_deg": 10.16654864687024,
+ "folds_lt_1deg": 0,
+ "folds_lt_0p1deg": 0,
+ "stl": "full_it0.stl",
+ "fold_deg": 1.0,
+ "worst_folds": [],
+ "t_fold_s": 4.9,
+ "volume_mesh": "VOLUME_OK 2295601 263.7",
+ "verdict": "PASS"
+}

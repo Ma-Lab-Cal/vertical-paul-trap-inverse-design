@@ -1,0 +1,5 @@
+# Fri Nov  6 02:56:35 PM PST 2026: local supervisor start E2E23B2 (12K, run_e2e23h.sh, tunnel key E2E22S, BEM on the Modal B200 tunnel, restarts <= 3, pid 4111417)
+# Fri Nov  6 02:56:37 PM PST 2026: start E2E23B2 E2E23h 12K (fresh; V_rf <= 150.0 V, Omega_rf corner; anchor K12 calib /home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E18_CAMPAIGNS_2026-10-23/cfg/calib_moore2023.json stray 0.0004811252243246882 kerr 0.3 bias 0.0 rho_max 5.672 T_max 0.0001 T_init 1.594085e-05; server <modal-tunnel-url>/)
+# Fri Nov  6 08:54:48 PM PST 2026: driver exited with code 0
+# Fri Nov  6 08:54:48 PM PST 2026: local supervisor: run_e2e23h.sh fresh exit 0 (restart 0/3, server <modal-tunnel-url>)
+# Fri Nov  6 08:54:48 PM PST 2026: local supervisor done E2E23B2 (exit 0)

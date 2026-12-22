@@ -1,0 +1,18 @@
+# Campaign drivers, fine-mesh evaluation, figures, tests and print-file scripts (Python 3.12).
+# Versions are those of the environment that ran the campaigns (the Modal image in
+# code/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/modal_e2e22s/modal_e2e22s.py) and of the workstation.
+numpy==1.26.4
+scipy==1.17.1
+torch==2.11.0          # the CPU wheel is enough for the drivers: pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+shapely==2.1.2
+matplotlib==3.10.9
+contourpy
+pillow
+triangle==20250106
+osqp==1.1.3
+# figures (3-D renders) and print-file checks
+pyvista==0.49.0
+vtk==9.7.1
+gmsh==4.15.2
+# optional: memory guard (run_guarded_cmd.py / memguard.py, used when GUARD=1)
+psutil

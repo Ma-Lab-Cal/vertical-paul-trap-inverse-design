@@ -1,0 +1,34 @@
+{
+ "label": "E2E23R_it199",
+ "sections": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/tapeout/work_11072026_E2E23R/checks/seam/sections_E2E23R_it199.json",
+ "rule": {
+  "w_neck_um": 20.0,
+  "w_tol_um": 0.5,
+  "reach_um": 10.200000000000001,
+  "piece_um2": 30.0,
+  "z_top_um": 29.99,
+  "z_neck_um": 10.0
+ },
+ "stats": {
+  "top_um2": 1693604.3459665454,
+  "neck_um2": 1406952.3098305445,
+  "top_parts": 20,
+  "neck_parts": 20,
+  "unsupported_um2": 0.0,
+  "thin_neck_um2": 0.0,
+  "cb": {
+   "found": true,
+   "top_um2": 2270.349476755003,
+   "neck_um2": 3655.261831120003,
+   "top_outside_neck_um2": 0.0,
+   "frustum": true,
+   "narrower_than_19p5_top_um2": 1224.0734754947832,
+   "narrower_than_19p5_neck_um2": 1598.3925700847253,
+   "max_radius_top_um": 71.8741516164191,
+   "arm_min_width_top_um": 4.6,
+   "arm_min_width_neck_um": 7.5
+  }
+ },
+ "findings": [],
+ "verdict": "PASS"
+}

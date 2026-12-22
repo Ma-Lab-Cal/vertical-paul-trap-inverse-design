@@ -1,0 +1,116 @@
+{
+ "label": "it0",
+ "run_dir": "../runs_anh/KR2",
+ "it": -1,
+ "loop_control_points": 58,
+ "z_range_um": [
+  30.0,
+  300.0000000000003
+ ],
+ "dev_limit_um": 0.1,
+ "crease_limit_deg": 1.0,
+ "verdict": "PASS",
+ "blades": [
+  {
+   "solid": 22,
+   "quadrant": 0,
+   "side_faces": 1,
+   "surface_types": {
+    "Unknown": 1
+   },
+   "edge_point_pairs": 408,
+   "max_crease_deg": 0.0,
+   "face_joins": 1,
+   "face_joins_with_crease_gt_1deg": 0,
+   "dev_um": {
+    "max_abs": 0.0015,
+    "p99": 0.001,
+    "min": -0.0015,
+    "max": 0.0006
+   },
+   "worst_at_um": [
+    187.77,
+    197.13,
+    299.75
+   ],
+   "samples": 4316000
+  },
+  {
+   "solid": 24,
+   "quadrant": 1,
+   "side_faces": 1,
+   "surface_types": {
+    "Unknown": 1
+   },
+   "edge_point_pairs": 408,
+   "max_crease_deg": 0.0,
+   "face_joins": 1,
+   "face_joins_with_crease_gt_1deg": 0,
+   "dev_um": {
+    "max_abs": 0.0015,
+    "p99": 0.001,
+    "min": -0.0015,
+    "max": 0.0006
+   },
+   "worst_at_um": [
+    -197.13,
+    187.77,
+    299.75
+   ],
+   "samples": 4316000
+  },
+  {
+   "solid": 26,
+   "quadrant": 2,
+   "side_faces": 1,
+   "surface_types": {
+    "Unknown": 1
+   },
+   "edge_point_pairs": 408,
+   "max_crease_deg": 0.0,
+   "face_joins": 1,
+   "face_joins_with_crease_gt_1deg": 0,
+   "dev_um": {
+    "max_abs": 0.0015,
+    "p99": 0.001,
+    "min": -0.0015,
+    "max": 0.0006
+   },
+   "worst_at_um": [
+    -187.77,
+    -197.13,
+    299.75
+   ],
+   "samples": 4316000
+  },
+  {
+   "solid": 28,
+   "quadrant": 3,
+   "side_faces": 1,
+   "surface_types": {
+    "Unknown": 1
+   },
+   "edge_point_pairs": 408,
+   "max_crease_deg": 0.0,
+   "face_joins": 1,
+   "face_joins_with_crease_gt_1deg": 0,
+   "dev_um": {
+    "max_abs": 0.0015,
+    "p99": 0.001,
+    "min": -0.0015,
+    "max": 0.0006
+   },
+   "worst_at_um": [
+    197.13,
+    -187.77,
+    299.75
+   ],
+   "samples": 4316000
+  }
+ ],
+ "max_abs_dev_um": 0.0015,
+ "max_crease_deg": 0.0,
+ "side_faces": [
+  1
+ ]
+}

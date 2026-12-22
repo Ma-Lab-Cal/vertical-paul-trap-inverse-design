@@ -1,0 +1,286 @@
+{
+ "label": "E2E23R_it199",
+ "run": "E2E23R",
+ "it": 199,
+ "pixel_um": 0.25,
+ "rule_max_um": 12.0,
+ "closed_wkt": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/tapeout/work_11072026_E2E23R/E2E23R_closed_it199_tracefix.wkt.json",
+ "cb_lip_trim_um": "8.6",
+ "raster_wide_um2": 1651.5,
+ "raster_spots": 12,
+ "violating_spots": 12,
+ "violating_um2": 1590.7200000000003,
+ "max_width_um": 12.932163678447194,
+ "orbits": [
+  {
+   "letter": "A",
+   "copies": 4,
+   "violation": true,
+   "max_width_um": 12.932163678447194,
+   "area_gt12_um2_each": 145.54000000000002,
+   "rep_center_um": [
+    255.39356886766024,
+    344.29380682666095
+   ],
+   "walls": [
+    "OUT1",
+    "GROUND_2",
+    "RF0"
+   ],
+   "members": [
+    {
+     "center_um": [
+      -255.3952222162253,
+      -344.2949964257731
+     ],
+     "max_width_um": 12.932163678447194,
+     "area_gt12_um2": 157.8125,
+     "touches": [
+      "BASE",
+      "OUT3",
+      "RF2"
+     ],
+     "raw": [
+      "OUT3",
+      "GROUND_4",
+      "RF2"
+     ]
+    },
+    {
+     "center_um": [
+      344.29467501778726,
+      -255.3952659370268
+     ],
+     "max_width_um": 12.931525362277839,
+     "area_gt12_um2": 157.8125,
+     "touches": [
+      "BASE",
+      "OUT0",
+      "RF3"
+     ],
+     "raw": [
+      "OUT0",
+      "GROUND_1",
+      "RF3"
+     ]
+    },
+    {
+     "center_um": [
+      -344.29467501778726,
+      255.39526593702678
+     ],
+     "max_width_um": 12.931525362277874,
+     "area_gt12_um2": 157.8125,
+     "touches": [
+      "BASE",
+      "OUT2",
+      "RF1"
+     ],
+     "raw": [
+      "OUT2",
+      "GROUND_6",
+      "RF1"
+     ]
+    },
+    {
+     "center_um": [
+      255.39356886766024,
+      344.29380682666095
+     ],
+     "max_width_um": 12.929484431218976,
+     "area_gt12_um2": 157.8125,
+     "touches": [
+      "BASE",
+      "OUT1",
+      "RF0"
+     ],
+     "raw": [
+      "OUT1",
+      "GROUND_2",
+      "RF0"
+     ]
+    }
+   ]
+  },
+  {
+   "letter": "B",
+   "copies": 4,
+   "violation": true,
+   "max_width_um": 12.527278869227647,
+   "area_gt12_um2_each": 129.10000000000002,
+   "rep_center_um": [
+    72.35501277982256,
+    75.06774076176808
+   ],
+   "walls": [
+    "IN0",
+    "IN1",
+    "RF0"
+   ],
+   "members": [
+    {
+     "center_um": [
+      -72.35497667571983,
+      -75.06810705536444
+     ],
+     "max_width_um": 12.527189345930887,
+     "area_gt12_um2": 132.8125,
+     "touches": [
+      "IN2",
+      "IN3",
+      "RF2"
+     ],
+     "raw": [
+      "IN2",
+      "IN3",
+      "RF2"
+     ]
+    },
+    {
+     "center_um": [
+      75.06811362844059,
+      -72.35522317923241
+     ],
+     "max_width_um": 12.527174089485753,
+     "area_gt12_um2": 132.8125,
+     "touches": [
+      "IN0",
+      "IN3",
+      "RF3"
+     ],
+     "raw": [
+      "IN0",
+      "IN3",
+      "RF3"
+     ]
+    },
+    {
+     "center_um": [
+      -75.06818233870739,
+      72.35506061875188
+     ],
+     "max_width_um": 12.527278869227647,
+     "area_gt12_um2": 132.8125,
+     "touches": [
+      "IN1",
+      "IN2",
+      "RF1"
+     ],
+     "raw": [
+      "IN1",
+      "IN2",
+      "RF1"
+     ]
+    },
+    {
+     "center_um": [
+      72.35501277982256,
+      75.06774076176808
+     ],
+     "max_width_um": 12.526743123226373,
+     "area_gt12_um2": 132.8125,
+     "touches": [
+      "IN0",
+      "IN1",
+      "RF0"
+     ],
+     "raw": [
+      "IN0",
+      "IN1",
+      "RF0"
+     ]
+    }
+   ]
+  },
+  {
+   "letter": "C",
+   "copies": 4,
+   "violation": true,
+   "max_width_um": 12.344620865945492,
+   "area_gt12_um2_each": 123.04000000000002,
+   "rep_center_um": [
+    412.1939602872819,
+    331.5535006331472
+   ],
+   "walls": [
+    "IN0",
+    "GROUND_0",
+    "RF0"
+   ],
+   "members": [
+    {
+     "center_um": [
+      331.5555265156553,
+      -412.19771835543213
+     ],
+     "max_width_um": 12.343963682474337,
+     "area_gt12_um2": 122.25,
+     "touches": [
+      "BASE",
+      "IN3",
+      "RF3"
+     ],
+     "raw": [
+      "IN3",
+      "GROUND_3",
+      "RF3"
+     ]
+    },
+    {
+     "center_um": [
+      -412.19747910686095,
+      -331.555154308736
+     ],
+     "max_width_um": 12.344620865945492,
+     "area_gt12_um2": 122.25,
+     "touches": [
+      "BASE",
+      "IN2",
+      "RF2"
+     ],
+     "raw": [
+      "IN2",
+      "GROUND_7",
+      "RF2"
+     ]
+    },
+    {
+     "center_um": [
+      412.1939602872819,
+      331.5535006331472
+     ],
+     "max_width_um": 12.339839082515825,
+     "area_gt12_um2": 122.25,
+     "touches": [
+      "BASE",
+      "IN0",
+      "RF0"
+     ],
+     "raw": [
+      "IN0",
+      "GROUND_0",
+      "RF0"
+     ]
+    },
+    {
+     "center_um": [
+      -331.55356435413137,
+      412.1940246886314
+     ],
+     "max_width_um": 12.339668181832899,
+     "area_gt12_um2": 122.25,
+     "touches": [
+      "BASE",
+      "IN1",
+      "RF1"
+     ],
+     "raw": [
+      "IN1",
+      "GROUND_5",
+      "RF1"
+     ]
+    }
+   ]
+  }
+ ]
+}

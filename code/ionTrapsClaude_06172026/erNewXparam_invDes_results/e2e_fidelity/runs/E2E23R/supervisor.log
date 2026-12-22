@@ -1,0 +1,18 @@
+# Thu Nov  5 08:12:14 PM PST 2026: Lambda supervisor start E2E23R (RT, fresh, server http://127.0.0.1:8768/, restarts <= 3, pid 3066521)
+# Thu Nov  5 08:12:14 PM PST 2026: start E2E23R E2E23 RT (fresh; V_rf <= 150.0 V, Omega_rf corner; anchor RT calib /home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E18_CAMPAIGNS_2026-10-23/cfg/calib_moore2023.json stray 0.0004811252243246882 kerr 3.0 bias 0.0 rho_max 5.672 T_max 0.0001 T_init 1.594085e-05; server http://127.0.0.1:8768/)
+# Thu Nov  5 08:44:55 PM PST 2026: driver exited with code 3
+# Thu Nov  5 08:44:55 PM PST 2026: Lambda supervisor: run_e2e23.sh exit 3 (mode fresh, restart 0/3)
+# Thu Nov  5 08:45:26 PM PST 2026: start E2E23R E2E23 RT (resume; V_rf <= 150.0 V, Omega_rf corner; anchor RT calib /home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E18_CAMPAIGNS_2026-10-23/cfg/calib_moore2023.json stray 0.0004811252243246882 kerr 3.0 bias 0.0 rho_max 5.672 T_max 0.0001 T_init 1.594085e-05; server http://127.0.0.1:8768/)
+# Thu Nov  5 09:00:44 PM PST 2026: driver exited with code 1
+# Thu Nov  5 09:00:44 PM PST 2026: Lambda supervisor: run_e2e23.sh exit 1 (mode resume, restart 1/3)
+# Thu Nov  5 09:01:15 PM PST 2026: start E2E23R E2E23 RT (resume; V_rf <= 150.0 V, Omega_rf corner; anchor RT calib /home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E18_CAMPAIGNS_2026-10-23/cfg/calib_moore2023.json stray 0.0004811252243246882 kerr 3.0 bias 0.0 rho_max 5.672 T_max 0.0001 T_init 1.594085e-05; server http://127.0.0.1:8768/)
+# Thu Nov  5 09:11:37 PM PST 2026: driver exited with code 1
+# Thu Nov  5 09:12:00 PM PST 2026: Lambda supervisor start E2E23R (RT, resume, server http://127.0.0.1:8768/, restarts <= 3, pid 3147266)
+# Thu Nov  5 09:12:00 PM PST 2026: start E2E23R E2E23 RT (resume; V_rf <= 150.0 V, Omega_rf corner; anchor RT calib /home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E18_CAMPAIGNS_2026-10-23/cfg/calib_moore2023.json stray 0.0004811252243246882 kerr 3.0 bias 0.0 rho_max 5.672 T_max 0.0001 T_init 1.594085e-05; server http://127.0.0.1:8768/)
+# Thu Nov  5 10:35:39 PM PST 2026: Lambda supervisor start E2E23R (RT, resume, server http://127.0.0.1:8768/, restarts <= 3, pid 3290067)
+# Thu Nov  5 10:35:39 PM PST 2026: start E2E23R E2E23 RT (resume; V_rf <= 150.0 V, Omega_rf corner; anchor RT calib /home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E18_CAMPAIGNS_2026-10-23/cfg/calib_moore2023.json stray 0.0004811252243246882 kerr 3.0 bias 0.0 rho_max 5.672 T_max 0.0001 T_init 1.594085e-05; server http://127.0.0.1:8768/)
+# Thu Nov  5 10:48:18 PM PST 2026: Lambda supervisor start E2E23R (RT, resume, server http://127.0.0.1:8768/, restarts <= 3, pid 3301756)
+# Thu Nov  5 10:48:19 PM PST 2026: start E2E23R E2E23 RT (resume; V_rf <= 150.0 V, Omega_rf corner; anchor RT calib /home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E18_CAMPAIGNS_2026-10-23/cfg/calib_moore2023.json stray 0.0004811252243246882 kerr 3.0 bias 0.0 rho_max 5.672 T_max 0.0001 T_init 1.594085e-05; server http://127.0.0.1:8768/)
+# Fri Nov  6 04:12:51 AM PST 2026: driver exited with code 0
+# Fri Nov  6 04:12:51 AM PST 2026: Lambda supervisor: run_e2e23.sh exit 0 (mode resume, restart 0/3)
+# Fri Nov  6 04:12:51 AM PST 2026: Lambda supervisor done E2E23R (exit 0)

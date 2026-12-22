@@ -1,0 +1,33 @@
+[tipmargin40] drc40 piece threshold 25 um2 (rule 30 um2; STL wall margin)
+[crumb40] drc40 width scan ignores eroded pieces < 0.001 um2
+[cert40] E2E23 closure convention: drc40 ground + check, flush pedestal, junction narrowing, printable closure
+[ring_clean] degenerate interior rings (area < 1 um2 or width < 0.1 um) and parts < 0.01 um2 dropped from the flush pedestal / fill / ground and the junction-narrowed tops; coincident-panel guard 50 nm
+[tiny-accept] rich_mesher guard relaxed for pieces < 100 um2 with <= 5000 triangles
+[v6] wrap objective installed: E2E22R: model of the stopped RT run E2E21R2 (cfg/E2E21R2_RT.json); Omega_rf designable (corner of q_Ba = 0.4 and V_rf = 150 V) | base name: E2E21R2 (RT, BEM Q00 in the loop, n_rad 3, heating anchor 1e5 /s; sigma_cal, t_F, stray drift and the 31 kHz line removed as at 12 K): wrapped MS, designable wrappers, revised MDDH (DAC 200 nV/rtHz, path mismatch 1 mm, GHz ref -130 dBc/Hz), Moore 2023 laser at w0 10 um (Delta0 -15.3 THz), wrapper SE x1.5, laser FM 3.8e3 Hz^2/Hz; s = 1, wrap table md5 78bfc5ad
+[E2E20] objective installed: s = 1, RWA residual off, drops ['freq_hold']
+[E2E22] objective installed: Omega_rf corner (corner of q_Ba = q_max and V_rf = 150.0 V, bounds [1e+07, 1e+09] Hz)
+[E2E22 certify] E2E23R it 199: objective E2E22 v1.0; design environment rt (/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E20_2026-10-27/cfg/E2E22R_RT.json); wrapper timing t_w 6.00 us, t_gap 0.00 us; T <= 100 us; C22 floor 0.56550; heads >= 600 V/m; ZZ >= 0.25
+[E2E16 certify] junction narrowing on the closure; bias-cancellation noise {'k12': 0.0, 'rt': 0.0} V/m
+    [junction] 5 junctions per sector (20 in the cell): widest disk 12.87 -> 11.67 um; added OUT 12.0 IN 26.5 RF 23.4 um2 per copy, ground 104.2 um2 (1.3s)
+[print closure] trim OUT 0, IN 0, RF 75 um2, regrow OUT 23, IN 29, RF 29 um2; widest gap 13.2 um, trench > 15 um 0 um2; min separation 6.96 um ('IN0', 'RF0'); junction fill {'OUT': 0.0, 'IN': 0.0, 'RF': 0.0} um2; bridges {'OUT': [], 'IN': [], 'RF': []}
+[cert40] printable closure: drc40 PASS (unsupported 0, thin neck 0, splits [], narrowest pad 41.0 um, other 49.0 um); widest gap 13.2 um, trench > 15 um 0 um2, min separation 6.96 um
+E2E23R it 199: closure (234s) trench 86008 um2, < 8 um 148, > 12 um 1652; ion height 226.8 um
+[ring_clean] fine mesh: 0 degenerate ring(s), 0 zero-area part(s) dropped before build_variant (longest so far 1.195 um)
+E2E23R it 199: MESH DRC PASS: widest trench 12.9 um at [-255.37500000000003, -344.375], > 12 um 915 um2, < 8 um 591 um2; exported metal missing from the mesh 28 um2 (largest patches []); closure passes [{'stage': 'A: closure ground the mesher would not build', 'um2': 1931.8, 'at_um': [(243, -345.1, 423.3), (243, 345.1, -423.3), (243, -423.3, -345.1), (243, 423.3, 345.1)]}, {'stage': 'B: pad / pedestal growth into the released ground', 'um2': {'OUT0': 121.6, 'IN0': 175.6, 'RF0': 200.8}}, {'stage': 'final mesher ground vs stage-B ground', 'lost_um2': 452.2, 'gained_um2': 70.9, 'lost_at': [(20, 334.4, -421.0), (20, 421.0, 334.4), (20, -421.0, -334.4)]}]
+[ring_clean] fine mesh N 37200: no coincident opposite panels
+E2E23R it 199: fine BEM N=37200 at z 226.8 um (27s)
+/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/e2e/torchphys/trap.py:78: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  if float(lam[0]) <= 0:
+/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/e2e/torchphys/gate.py:248: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  self.S = torch.sparse_coo_tensor(np.vstack([r, c]), S[r, c], S.shape, dtype=RT).coalesce()
+E2E23R it 199 rt: global (a2, T) pre-scan best r_lin 2.2715e-04 at a2 1.820 C2ref, T 16.0 us (126 feasible coarse points)
+E2E23R it 199 [rt]: torch scan 100 points (1941s); best r_lin 2.27145e-04 at a2 1.820 C2ref, T 16.00 us (scan centre 2.27145e-04)
+E2E23R it 199 k12: global (a2, T) pre-scan best r_lin 3.9854e-05 at a2 1.600 C2ref, T 25.0 us (126 feasible coarse points)
+E2E23R it 199 [k12]: torch scan 175 points (4006s); best r_lin 3.97954e-05 at a2 1.600 C2ref, T 24.06 us (scan centre 3.98545e-05)
+E2E23R it 199 best@rt: r_lin 2.2715e-04 (joint 4.4353e-04, cross +95.3 %) | spec 1.7e-07 pos 6.1e-05 laser 2.0e-08 freq 0.0e+00 heat 8.0e-05 dw 5.4e-06 kerr 3.0e-05 stray 0.0e+00 SE 3.1e-05 RWA 0.0e+00 | pos split V 7.6e-05 S 0.0e+00 | heads 640/1276 ZZ +6.70
+E2E23R it 199 best@k12: r_lin 3.9795e-05 (joint 3.8905e-04, cross +877.6 %) | spec 1.3e-09 pos 2.7e-06 laser 1.6e-08 freq 0.0e+00 heat 8.8e-07 dw 4.3e-06 kerr 2.6e-06 stray 0.0e+00 SE 1.6e-05 RWA 0.0e+00 | pos split V 1.0e-04 S 0.0e+00 | heads 640/2164 ZZ +9.53
+E2E23R it 199 iterate@rt: r_lin 2.3015e-04 (joint 4.5033e-04, cross +95.7 %) | spec 4.3e-07 pos 6.1e-05 laser 1.9e-08 freq 0.0e+00 heat 7.5e-05 dw 6.0e-06 kerr 4.0e-05 stray 0.0e+00 SE 2.8e-05 RWA 0.0e+00 | pos split V 7.6e-05 S 0.0e+00 | heads 640/1276 ZZ +6.70
+E2E23R it 199 iterate@k12: r_lin 5.3680e-05 (joint 3.3503e-04, cross +524.1 %) | spec 3.8e-07 pos 2.1e-06 laser 1.9e-08 freq 0.0e+00 heat 9.5e-07 dw 3.3e-06 kerr 1.3e-06 stray 0.0e+00 SE 2.8e-05 RWA 0.0e+00 | pos split V 7.6e-05 S 0.0e+00 | heads 640/1276 ZZ +6.70
+[E2E22 certify] 0 failed evaluations / feasibility tests (cert_errors.json)
+guard {'min_avail_gb': 70.0, 'peak_rss_gb': 0.0, 'tripped': False, 'cap_gb': 25.0, 'returncode': 0}

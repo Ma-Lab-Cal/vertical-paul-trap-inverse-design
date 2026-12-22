@@ -1,0 +1,205 @@
+{
+ "label": "it0",
+ "sections": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/tapeout/work_11082026_it0print/checks/seam/sections_it0.json",
+ "rule": {
+  "lip_free_um": 1.5,
+  "w_neck_um": 20.0,
+  "w_tol_um": 0.5,
+  "reach_um": 10.200000000000001,
+  "piece_um2": 30.0
+ },
+ "stats": {
+  "top_um2": 1655602.7864854496,
+  "neck_um2": 1327040.96183637,
+  "lip_um2": 276486.8167481138,
+  "unsupported_overhang_um2": 0.0,
+  "thin_neck_um2": 2650.0737820617514,
+  "thin_neck_pieces": 24,
+  "max_tip_overhang_um": 2.56,
+  "max_overhang_um": 14.87,
+  "cb": {
+   "found": true,
+   "top_um2": 6399.999999999999,
+   "neck_um2": 6399.999999999999,
+   "top_outside_neck_um2": 0.0,
+   "frustum": true,
+   "narrower_than_19p5_top_um2": 76.5918370093031,
+   "narrower_than_19p5_neck_um2": 76.59183700930308,
+   "max_radius_top_um": 56.568542494923804,
+   "arm_min_width_top_um": 10.5,
+   "arm_min_width_neck_um": 10.5
+  }
+ },
+ "solid_tips": [
+  {
+   "x_um": 296.4,
+   "y_um": 225.3,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 27.4,
+   "overhang_over_neck_um": 2.09
+  },
+  {
+   "x_um": 669.7,
+   "y_um": 598.6,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 26.6,
+   "overhang_over_neck_um": 2.11
+  },
+  {
+   "x_um": 669.7,
+   "y_um": -598.6,
+   "thin_neck_um2": 115.6,
+   "top_beyond_good_reach_um2": 27.4,
+   "overhang_over_neck_um": 2.07
+  },
+  {
+   "x_um": 284.7,
+   "y_um": -213.6,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 27.5,
+   "overhang_over_neck_um": 2.55
+  },
+  {
+   "x_um": 284.7,
+   "y_um": 142.9,
+   "thin_neck_um2": 115.6,
+   "top_beyond_good_reach_um2": 27.6,
+   "overhang_over_neck_um": 2.56
+  },
+  {
+   "x_um": 95.1,
+   "y_um": -51.1,
+   "thin_neck_um2": 84.8,
+   "top_beyond_good_reach_um2": 9.0,
+   "overhang_over_neck_um": 2.24
+  },
+  {
+   "x_um": 225.3,
+   "y_um": -296.4,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 27.4,
+   "overhang_over_neck_um": 2.09
+  },
+  {
+   "x_um": 598.6,
+   "y_um": -669.7,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 26.6,
+   "overhang_over_neck_um": 2.11
+  },
+  {
+   "x_um": 598.6,
+   "y_um": 669.7,
+   "thin_neck_um2": 115.7,
+   "top_beyond_good_reach_um2": 26.7,
+   "overhang_over_neck_um": 2.1
+  },
+  {
+   "x_um": -142.9,
+   "y_um": 284.7,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 27.5,
+   "overhang_over_neck_um": 2.56
+  },
+  {
+   "x_um": 213.6,
+   "y_um": 284.7,
+   "thin_neck_um2": 115.6,
+   "top_beyond_good_reach_um2": 27.6,
+   "overhang_over_neck_um": 2.55
+  },
+  {
+   "x_um": -51.1,
+   "y_um": -95.1,
+   "thin_neck_um2": 84.8,
+   "top_beyond_good_reach_um2": 8.9,
+   "overhang_over_neck_um": 2.24
+  },
+  {
+   "x_um": -213.6,
+   "y_um": -284.7,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 27.5,
+   "overhang_over_neck_um": 2.55
+  },
+  {
+   "x_um": 142.9,
+   "y_um": -284.7,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 27.5,
+   "overhang_over_neck_um": 2.56
+  },
+  {
+   "x_um": 51.1,
+   "y_um": 95.1,
+   "thin_neck_um2": 84.8,
+   "top_beyond_good_reach_um2": 9.0,
+   "overhang_over_neck_um": 2.24
+  },
+  {
+   "x_um": -95.1,
+   "y_um": 51.1,
+   "thin_neck_um2": 84.8,
+   "top_beyond_good_reach_um2": 9.0,
+   "overhang_over_neck_um": 2.24
+  },
+  {
+   "x_um": -598.6,
+   "y_um": -669.7,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 26.6,
+   "overhang_over_neck_um": 2.1
+  },
+  {
+   "x_um": -284.7,
+   "y_um": 213.6,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 27.5,
+   "overhang_over_neck_um": 2.55
+  },
+  {
+   "x_um": -284.7,
+   "y_um": -142.9,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 27.5,
+   "overhang_over_neck_um": 2.56
+  },
+  {
+   "x_um": -225.3,
+   "y_um": 296.4,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 26.6,
+   "overhang_over_neck_um": 2.1
+  },
+  {
+   "x_um": -598.6,
+   "y_um": 669.7,
+   "thin_neck_um2": 115.7,
+   "top_beyond_good_reach_um2": 26.7,
+   "overhang_over_neck_um": 2.09
+  },
+  {
+   "x_um": -669.7,
+   "y_um": -598.6,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 26.7,
+   "overhang_over_neck_um": 2.11
+  },
+  {
+   "x_um": -296.4,
+   "y_um": -225.3,
+   "thin_neck_um2": 115.5,
+   "top_beyond_good_reach_um2": 26.7,
+   "overhang_over_neck_um": 2.08
+  },
+  {
+   "x_um": -669.7,
+   "y_um": 598.6,
+   "thin_neck_um2": 115.6,
+   "top_beyond_good_reach_um2": 26.7,
+   "overhang_over_neck_um": 2.09
+  }
+ ],
+ "findings": [],
+ "verdict": "PASS"
+}

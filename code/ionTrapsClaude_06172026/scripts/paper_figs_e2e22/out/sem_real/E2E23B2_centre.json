@@ -1,0 +1,18 @@
+{
+ "name": "E2E23B2_centre",
+ "sem": "S1_048.tif",
+ "design": "E2E23B2_it199",
+ "crop_px": [
+  984,
+  522,
+  2051,
+  1323
+ ],
+ "um_per_px_horizontal": 0.674479,
+ "tilt_deg": 30.0,
+ "levels": [
+  1.0,
+  254.0
+ ],
+ "note": "SEM of the printed chip, cropped and level-stretched only"
+}

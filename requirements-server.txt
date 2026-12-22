@@ -1,0 +1,4 @@
+# BEM solver server (code/server), as deployed for the campaigns: its own environment, Python 3.12.
+numpy==1.26.4
+scipy==1.13.1
+torch==2.7.0           # CUDA 12.8 wheel: pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cu128  (runs on CPU too: --device cpu)

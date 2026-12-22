@@ -1,0 +1,65 @@
+{
+ "stl": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/tapeout/tapeout_11082026_it0print/it0/full_it0.stl",
+ "px_um": 0.25,
+ "cb_half_um": 60.0,
+ "widest_top_gap_away_from_cb_um": 14.92,
+ "at_away_um": [
+  162.2,
+  -293.3
+ ],
+ "widest_top_gap_at_cb_um": 12.53,
+ "at_cb_um": [
+  -38.0,
+  -46.5
+ ],
+ "widest_gap_seen_from_above_at_cb_um": 12.53,
+ "at_cb_above_um": [
+  -38.0,
+  -46.5
+ ],
+ "widest_top_gap_away_exact_um": 14.849,
+ "at_away_exact_um": [
+  -162.366,
+  293.165
+ ],
+ "next_widest_away_exact_um": [
+  [
+   14.849,
+   [
+    -162.366,
+    293.165
+   ]
+  ],
+  [
+   14.845,
+   [
+    293.158,
+    162.367
+   ]
+  ],
+  [
+   14.835,
+   [
+    -293.136,
+    -162.372
+   ]
+  ],
+  [
+   14.835,
+   [
+    162.372,
+    -293.136
+   ]
+  ],
+  [
+   14.75,
+   [
+    -277.33,
+    -217.405
+   ]
+  ]
+ ],
+ "refined_candidates": 24,
+ "layout_widest_away_um": 14.82,
+ "layout_cb_top_to_in_pads_um": 10.0
+}

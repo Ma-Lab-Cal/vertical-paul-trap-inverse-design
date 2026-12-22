@@ -1,0 +1,299 @@
+{
+ "variant": "wrap",
+ "name": "E2E22: model of the cryogenic design of record E2E21 it 199 (cfg/E2E21_12K.json); Omega_rf designable (corner of q_Ba = 0.4 and V_rf = 150 V) | base name: E2E21 (S_E pin removed, BEM Q00 in the loop): E2E20 pruned 12K: wrapped MS, designable wrappers, revised MDDH (DAC 200 nV/rtHz, path mismatch 1 mm, GHz ref -130 dBc/Hz), Moore 2023 laser at w0 10 um (213 kW/cm^2 per path, Delta0 -15.3 THz, eta_M 0.0402), audit 10/25 fixes (S_E pinned to the seed, radial n 0.3, wrapper SE x1.5, laser FM 3.8e3 Hz^2/Hz); s = 1",
+ "params": {
+  "frame": {
+   "mode": "shared",
+   "modes": {
+    "fixed": {
+     "t_hold_s": 0.5,
+     "sigma_cal_rad": 0.1,
+     "laser_h2": 0.00089,
+     "laser_drift_rad_per_s": 0
+    },
+    "shared": {
+     "t_hold_s": 0.0001,
+     "sigma_cal_rad": 0.0,
+     "laser_h2": 0.205,
+     "laser_drift_rad_per_s": 0
+    }
+   },
+   "note": "not used by the wrapped gate (no phase reference enters); set to shared for clarity"
+  },
+  "freqcal": {
+   "t_hold_s": 15,
+   "sigma_cal_Hz": 0.0
+  },
+  "static_field": {
+   "E_cancel_Vpm": 0.0,
+   "E_axial_Vpm": 0.0
+  },
+  "electrode": {
+   "white": 2e-07,
+   "flicker1k": 0.0,
+   "fLP": 100000.0,
+   "order": 1,
+   "lines": [],
+   "drift_V_per_h": 0.0
+  },
+  "prop_independent": {
+   "h0": 0,
+   "h1": 0.0,
+   "h2": 0,
+   "drift_per_h": 0.0
+  },
+  "prop_shared": {
+   "h0": 0.0,
+   "h1": 0.0,
+   "h2": 0,
+   "drift_per_h": 0.0
+  },
+  "stray": {
+   "drift_Vpm_per_h": 0.0
+  },
+  "surface": {
+   "S1M": 2.981e-11,
+   "alpha": 1.0
+  },
+  "vibration": {
+   "A100": 0.0,
+   "a": 2.0,
+   "Ahf": 0.0,
+   "fhf": 20000.0,
+   "lines": []
+  },
+  "laser": {
+   "scale": 1.0,
+   "fac": 1000,
+   "pedestal": {
+    "S0": 0.0,
+    "ffl": 1000,
+    "fbw": 300000.0
+   },
+   "dL": 0.001,
+   "Snu": 0.0,
+   "white": 4e-14,
+   "lines": [],
+   "h2_free": 0.0,
+   "drift_rad_per_s": 0.0
+  },
+  "heating": {
+   "rate_per_s": 1000.0
+  },
+  "se": {
+   "p_ref": null,
+   "anchor": "Moore 2023: p_SE 1e-4 at Delta0 for A_M = pi/0.0402; kappa and cap in calib / gate_config"
+  },
+  "intensity": {
+   "eps": 0.001
+  },
+  "kerr": {
+   "nbar_radial": 0.3
+  },
+  "wrapper": {
+   "r_cal": 0.0,
+   "t_w_bounds_us": [
+    1.0,
+    6.0
+   ],
+   "t_gap_bounds_us": [
+    0.0,
+    5.0
+   ],
+   "t_w_init_us": 2.0,
+   "t_gap_init_us": 0.0,
+   "shape": "sin2",
+   "se_geom_factor": 1.0
+  }
+ },
+ "calib": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E18_CAMPAIGNS_2026-10-23/cfg/calib_moore2023.json",
+ "cli": {
+  "stray": 0.0004811252243246882,
+  "kerr": 0.3
+ },
+ "table_wrap": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E19_2026-10-26/out/ff_table_gap_sin2_T100.json",
+ "mddh_revised": {
+  "electrode.white": 2e-07,
+  "laser.dL": 0.001,
+  "laser.pedestal.S0": 2e-13,
+  "laser.Snu": 1000.0,
+  "se.p_ref": 0.0005
+ },
+ "gate_config": "/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E20_2026-10-27/cfg/gate_config_axial4_e2e20.json",
+ "moore_laser": {
+  "source": "Moore et al., PRA 107, 032413 (2023), Table II (171Yb+: Delta -15.3 THz, eta 0.046 at P3/2 -> 0.0402 at the laser, 0.67 W, 1e-4) and Fig. 7 (w0 20 um, 10 us gate, 5 MHz); 3-beam P, P, 2P = two beam paths of 2P",
+  "intensity_per_path_kW_cm2": 53.316905935784945,
+  "power_per_path_at_pino_spot_mW": 60.50937499999999,
+  "eta_moore_at_laser": 0.040175146370693554,
+  "delta0_THz": -15.3,
+  "lambda0_nm": 376.6284224676189,
+  "omega0_over_2pi_MHz": 1.2445505372563708,
+  "area_moore_rad": 78.1974164973169,
+  "kappa": 2.5576292537345194e-06,
+  "drive_cap_rad_s": 3909870.8248658446,
+  "delta_k_per_m": 23592924.341977127,
+  "delta_k_old_per_m": 23996127.13020992,
+  "rho_bounds_cli": {
+   "rho_min": 0.5,
+   "rho_max": 10.0,
+   "margin": 1.05
+  },
+  "rho_min_detuning_THz": -8.156222750020516,
+  "rho_max_detuning_THz": -91.87556206906747,
+  "kappa_over_cap_vs_FG": 1.3709132400411683
+ },
+ "h_changes_vs_GM": {
+  "params.heating.pin_Q00_code": 0.0025048343582020605,
+  "params.wrapper.se_geom_factor": 1.5,
+  "params.laser.Snu": 3800.0,
+  "params.kerr.nbar_radial": 0.3,
+  "cli.kerr": 0.3,
+  "audit": "audit_params_2026-10-25/PARAM_AUDIT.md P1, P2, M5, P11"
+ },
+ "e2e20": {
+  "rwa_drive_scale": false,
+  "drop": [
+   "freq_hold"
+  ],
+  "rwa_residual": false
+ },
+ "e2e20_laser": {
+  "source": "run H Moore laser (Moore et al., PRA 107, 032413 (2023), Table II / Fig. 7) with w0 10 um (user 10/27; Pino et al. 2021 use ~8 um)",
+  "power_total_W": 0.67,
+  "power_per_path_W": 0.335,
+  "w0_um": 10.0,
+  "intensity_per_path_kW_cm2": 213.26762374313978,
+  "drive_cap_rad_s": 15639483.299463378,
+  "omega0_over_2pi_MHz": 4.978202149025483,
+  "cap_scale_vs_H": 4.0,
+  "kappa": "unchanged (calib_moore2023.json se.kappa 2.5576e-6 per rad of s D (T - tau_r))",
+  "rho_definition": "rho = h(Delta0) / h(Delta), h(Delta) = w_f / (|Delta| (|Delta| + w_f)), w_f 99.8 THz, Delta0 -15.3 THz",
+  "rho_to_detuning": {
+   "1": {
+    "Delta_THz": -15.3,
+    "lambda_nm": 376.6284224676189
+   },
+   "2": {
+    "Delta_THz": -27.637539295492218,
+    "lambda_nm": 382.55792335608186
+   },
+   "4": {
+    "Delta_THz": -47.742869683351685,
+    "lambda_nm": 392.6312418667254
+   },
+   "5": {
+    "Delta_THz": -56.378690244093626,
+    "lambda_nm": 397.1227535284047
+   },
+   "8": {
+    "Delta_THz": -78.85655323128218,
+    "lambda_nm": 409.3101691663545
+   },
+   "10": {
+    "Delta_THz": -91.87556206906747,
+    "lambda_nm": 416.7173220240287
+   },
+   "15": {
+    "Delta_THz": -120.11605806511338,
+    "lambda_nm": 433.7438665016144
+   },
+   "20": {
+    "Delta_THz": -144.2921986074621,
+    "lambda_nm": 449.4654365788048
+   },
+   "30": {
+    "Delta_THz": -185.3039753065411,
+    "lambda_nm": 478.9123817050171
+   },
+   "50": {
+    "Delta_THz": -251.00116317488707,
+    "lambda_nm": 535.0676977588552
+   }
+  },
+  "rho_bounds": "driver --rho-max / --rho-min, set at launch from the red-detuning bound (pending)"
+ },
+ "e2e20_changes_vs_H": {
+  "gate_config": "drive cap x4 (w0 20 -> 10 um at 0.67 W)",
+  "s": "1 (e2e20.rwa_drive_scale false)",
+  "rho_bounds": "set at launch",
+  "user": "10/27"
+ },
+ "e2e20_pruning": {
+  "doc": "E2E20 pruned objective (10/27, pending sign-off): 28 of 42 assumed inputs removed after the one-at-a-time study (out/ablation/ablation_e2e20.json): DAC 1/f, pickup line, offset drift; all DAC gain and reference terms (gain 1/f, gain drift, shim field, reference white, 1/f, drift, static axial field); frequency calibration residual and recalibration interval (drop freq_hold); stray drift; all vibration; reference pedestal, UV frequency noise x path mismatch, acoustic line; beam-path wander h2 and its roll-off; RWA residual (driver rwa False); wrapper scattering geometry factor -> 1. Combined change of r: seed -1.99 % (12 K) / -0.55 % (RT); run-H it 199 under E2E20 -9.60 % / -1.70 %. Detuning bound 400 nm (rho_max 5.672).",
+  "removed": [
+   "dac_flicker",
+   "dac_line",
+   "dac_drift",
+   "gain_h1",
+   "gain_drift",
+   "bias_field",
+   "ref_h0",
+   "ref_h1",
+   "ref_drift",
+   "axial_field",
+   "fcal_sigma",
+   "fcal_hold",
+   "stray_drift",
+   "vib_A100",
+   "vib_a",
+   "vib_Ahf",
+   "vib_fhf",
+   "vib_line",
+   "las_S0",
+   "las_ffl",
+   "las_fbw",
+   "las_Snu",
+   "las_dL",
+   "las_line",
+   "se_geom",
+   "las_h2",
+   "las_fac",
+   "rwa"
+  ],
+  "driver_spec_inputs": {
+   "rwa": false,
+   "electrode_noise_V_rtHz": 0.0,
+   "bias_cancel_Vpm": 0.0
+  },
+  "driver_cli": {
+   "rho_max": 5.672,
+   "rho_max_note": "lambda <= 400 nm (user 10/27)",
+   "T_max": 0.0001
+  },
+  "source": "param_ablation_e2e20.py case prune_v2",
+  "status": "SIGNED by the user 10/27 (3rd round)"
+ },
+ "e2e20_launch": {
+  "rho_max": 5.672,
+  "rho_min": 0.5,
+  "lambda_max_nm": 400.0,
+  "T_max_s": 0.0001,
+  "T_init_s": 1.594085e-05,
+  "electrode_noise_V_rtHz": 0.0,
+  "bias_cancel_Vpm": 0.0,
+  "W0": "kept (user 10/27)",
+  "table_wrap": "E2E19 T100 table",
+  "user": "10/27 3rd round: keep W0, T_max 100 us, prune, lambda <= 400 nm, launch 12 K + RT"
+ },
+ "e2e21_unpin": {
+  "user": "10/28: \"We should immediately add back Q_00 at all temperatures and redesign both 12K and RT with the E2E20 and E2E20R2 hyperparameters\"",
+  "base": "cfg/E2E20P_12K.json",
+  "tag": "E2E21",
+  "removed": {
+   "params.heating.pin_Q00_code": 0.0025048343582020605
+  },
+  "effect": "surface-noise level at the ion follows the design BEM Q00 (seed value unchanged, so r(seed) is unchanged)",
+  "unchanged": "every other input of the base config, laser, bounds, seed, optimiser settings"
+ },
+ "e2e22": {
+  "omega_mode": "corner",
+  "V_max": 150.0,
+  "omega_min_Hz": 10000000.0,
+  "omega_max_Hz": 1000000000.0,
+  "user": "10/29: \"Word from on high is we need to redo both 12K and RT. Use the same RT model as the run we just stopped, and the same 12K model as the design of record. However, now, our maximum RF voltage is 150V, and we are making the RF frequency designable (nominally constrained to the interval [10MHz,1GHz] ...). The seed should also opertate the the \\\"optimal\\\" RF frequency\"",
+  "note": "Omega_rf = sqrt(2 e sqrt3 c22 1e12 V_max / (q_max m_Ba)) (q_Ba = 0.4 and V_rf = 150 V together), evaluated in the graph from C22 at every evaluation; driver --rf-vmax 150; certificate dJ_dlnVoOm < 0 logged per iteration",
+  "tag": "E2E22",
+  "base": "cfg/E2E21_12K.json",
+  "base_sha256": "de87fa3375de62b0fea6ba805b6e11617693c44a3563a4215c4707ff969793ba"
+ }
+}

@@ -1,0 +1,3842 @@
+{
+ "mesh.E2E22.k12.stored_rel_vs_certificate": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin re-evaluated with the stored certified C, Q at the certified point, relative to the certificate"
+ },
+ "mesh.E2E22.N.coarse": {
+  "value": 23021,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: boundary-element panels per sector at mesh level coarse"
+ },
+ "mesh.E2E22.C_rel_vs_stored.coarse": {
+  "value": 0.0015522583907336027,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level coarse"
+ },
+ "mesh.E2E22.k12.r_fixed.coarse": {
+  "value": 3.964793439021283e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin at the certified operating point, mesh level coarse"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_cert.coarse": {
+  "value": 0.00020477469756352562,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level coarse) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_xxfine.coarse": {
+  "value": 0.00016137507785107807,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level coarse) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.r_reopt.coarse": {
+  "value": 3.964793439021283e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin re-optimised (a2, T) at mesh level coarse"
+ },
+ "mesh.E2E22.k12.reopt_rel_vs_cert.coarse": {
+  "value": 0.00020477469756352562,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: re-optimised r_lin(level coarse) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.k12.C22_floor_ok.coarse": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: |C22| >= geometry floor 0.5655 (certificate), level coarse"
+ },
+ "mesh.E2E22.C22.coarse": {
+  "value": 0.5695933240370072,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level coarse"
+ },
+ "mesh.E2E22.Q11_rel_vs_xxfine.coarse": {
+  "value": -0.015992264991837257,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: Q11(level coarse) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22.N.loop": {
+  "value": 28795,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: boundary-element panels per sector at mesh level loop"
+ },
+ "mesh.E2E22.C_rel_vs_stored.loop": {
+  "value": 0.0006940120466960707,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level loop"
+ },
+ "mesh.E2E22.k12.r_fixed.loop": {
+  "value": 3.964382249378519e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin at the certified operating point, mesh level loop"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_cert.loop": {
+  "value": 0.00010104322949988642,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level loop) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_xxfine.loop": {
+  "value": 5.76481107719129e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level loop) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.r_reopt.loop": {
+  "value": 3.964382249378519e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin re-optimised (a2, T) at mesh level loop"
+ },
+ "mesh.E2E22.k12.reopt_rel_vs_cert.loop": {
+  "value": 0.00010104322949988642,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: re-optimised r_lin(level loop) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.k12.C22_floor_ok.loop": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: |C22| >= geometry floor 0.5655 (certificate), level loop"
+ },
+ "mesh.E2E22.C22.loop": {
+  "value": 0.5709219055965383,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level loop"
+ },
+ "mesh.E2E22.Q11_rel_vs_xxfine.loop": {
+  "value": -0.007587444304159252,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: Q11(level loop) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22.N.cert": {
+  "value": 40286,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: boundary-element panels per sector at mesh level cert"
+ },
+ "mesh.E2E22.C_rel_vs_stored.cert": {
+  "value": 1.5526392943340204e-21,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level cert"
+ },
+ "mesh.E2E22.k12.r_fixed.cert": {
+  "value": 3.96398171586427e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin at the certified operating point, mesh level cert"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level cert) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_xxfine.cert": {
+  "value": -4.3390734387971364e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level cert) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.r_reopt.cert": {
+  "value": 3.96398171586427e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin re-optimised (a2, T) at mesh level cert"
+ },
+ "mesh.E2E22.k12.reopt_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: re-optimised r_lin(level cert) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.k12.C22_floor_ok.cert": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: |C22| >= geometry floor 0.5655 (certificate), level cert"
+ },
+ "mesh.E2E22.C22.cert": {
+  "value": 0.571653813574189,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level cert"
+ },
+ "mesh.E2E22.Q11_rel_vs_xxfine.cert": {
+  "value": -0.003999305450314239,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: Q11(level cert) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22.N.xfine": {
+  "value": 46519,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: boundary-element panels per sector at mesh level xfine"
+ },
+ "mesh.E2E22.C_rel_vs_stored.xfine": {
+  "value": 0.00026162901141388696,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level xfine"
+ },
+ "mesh.E2E22.k12.r_fixed.xfine": {
+  "value": 3.9641626622677394e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin at the certified operating point, mesh level xfine"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_cert.xfine": {
+  "value": 4.5647638268642154e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level xfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_xxfine.xfine": {
+  "value": 2.2549231961654925e-06,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level xfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.r_reopt.xfine": {
+  "value": 3.9641626622677394e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin re-optimised (a2, T) at mesh level xfine"
+ },
+ "mesh.E2E22.k12.reopt_rel_vs_cert.xfine": {
+  "value": 4.5647638268642154e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: re-optimised r_lin(level xfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.k12.C22_floor_ok.xfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: |C22| >= geometry floor 0.5655 (certificate), level xfine"
+ },
+ "mesh.E2E22.C22.xfine": {
+  "value": 0.5718672723040494,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level xfine"
+ },
+ "mesh.E2E22.Q11_rel_vs_xxfine.xfine": {
+  "value": -0.0013381792489736144,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: Q11(level xfine) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22.N.xxfine": {
+  "value": 56310,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: boundary-element panels per sector at mesh level xxfine"
+ },
+ "mesh.E2E22.C_rel_vs_stored.xxfine": {
+  "value": 0.0005211802402104023,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level xxfine"
+ },
+ "mesh.E2E22.k12.r_fixed.xxfine": {
+  "value": 3.964153723405555e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin at the certified operating point, mesh level xxfine"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_cert.xxfine": {
+  "value": 4.339261722541288e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level xxfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.fixed_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin(level xxfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.k12.r_reopt.xxfine": {
+  "value": 3.964153723405555e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: r_lin re-optimised (a2, T) at mesh level xxfine"
+ },
+ "mesh.E2E22.k12.reopt_rel_vs_cert.xxfine": {
+  "value": 4.339261722541288e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: re-optimised r_lin(level xxfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.k12.C22_floor_ok.xxfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: |C22| >= geometry floor 0.5655 (certificate), level xxfine"
+ },
+ "mesh.E2E22.C22.xxfine": {
+  "value": 0.5720662648907344,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level xxfine"
+ },
+ "mesh.E2E22.Q11_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22: Q11(level xxfine) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22.k12.reopt_levels_moved": {
+  "value": 0,
+  "unit": "levels",
+  "source": "out/verify_bem/conv/E2E22_k12.json",
+  "description": "E2E22 12 K: number of mesh levels at which the re-optimisation moves away from the certified point"
+ },
+ "mesh.E2E22.rt.stored_rel_vs_certificate": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin re-evaluated with the stored certified C, Q at the certified point, relative to the certificate"
+ },
+ "mesh.E2E22.rt.r_fixed.coarse": {
+  "value": 0.0002858795731305792,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin at the certified operating point, mesh level coarse"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_cert.coarse": {
+  "value": -0.0055898479321427885,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level coarse) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_xxfine.coarse": {
+  "value": -0.0077748828246629875,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level coarse) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.r_reopt.coarse": {
+  "value": 0.0002858795731305792,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin re-optimised (a2, T) at mesh level coarse"
+ },
+ "mesh.E2E22.rt.reopt_rel_vs_cert.coarse": {
+  "value": -0.0055898479321427885,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: re-optimised r_lin(level coarse) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.rt.C22_floor_ok.coarse": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: |C22| >= geometry floor 0.5655 (certificate), level coarse"
+ },
+ "mesh.E2E22.rt.r_fixed.loop": {
+  "value": 0.0002870431762289718,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin at the certified operating point, mesh level loop"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_cert.loop": {
+  "value": -0.0015423438682875545,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level loop) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_xxfine.loop": {
+  "value": -0.003736272412575903,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level loop) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.r_reopt.loop": {
+  "value": 0.0002870431762289718,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin re-optimised (a2, T) at mesh level loop"
+ },
+ "mesh.E2E22.rt.reopt_rel_vs_cert.loop": {
+  "value": -0.0015423438682875545,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: re-optimised r_lin(level loop) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.rt.C22_floor_ok.loop": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: |C22| >= geometry floor 0.5655 (certificate), level loop"
+ },
+ "mesh.E2E22.rt.r_fixed.cert": {
+  "value": 0.0002874865793919119,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin at the certified operating point, mesh level cert"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level cert) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_xxfine.cert": {
+  "value": -0.0021973175635591202,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level cert) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.r_reopt.cert": {
+  "value": 0.0002874865793919119,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin re-optimised (a2, T) at mesh level cert"
+ },
+ "mesh.E2E22.rt.reopt_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: re-optimised r_lin(level cert) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.rt.C22_floor_ok.cert": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: |C22| >= geometry floor 0.5655 (certificate), level cert"
+ },
+ "mesh.E2E22.rt.r_fixed.xfine": {
+  "value": 0.00028792816975064156,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin at the certified operating point, mesh level xfine"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_cert.xfine": {
+  "value": 0.0015360381679858648,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level xfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_xxfine.xfine": {
+  "value": -0.0006646545592180475,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level xfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.r_reopt.xfine": {
+  "value": 0.00028792816975064156,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin re-optimised (a2, T) at mesh level xfine"
+ },
+ "mesh.E2E22.rt.reopt_rel_vs_cert.xfine": {
+  "value": 0.0015360381679858648,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: re-optimised r_lin(level xfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.rt.C22_floor_ok.xfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: |C22| >= geometry floor 0.5655 (certificate), level xfine"
+ },
+ "mesh.E2E22.rt.r_fixed.xxfine": {
+  "value": 0.0002881196698027764,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin at the certified operating point, mesh level xxfine"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_cert.xxfine": {
+  "value": 0.002202156400495703,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level xxfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.fixed_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin(level xxfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22.rt.r_reopt.xxfine": {
+  "value": 0.0002881196698027764,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: r_lin re-optimised (a2, T) at mesh level xxfine"
+ },
+ "mesh.E2E22.rt.reopt_rel_vs_cert.xxfine": {
+  "value": 0.002202156400495703,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: re-optimised r_lin(level xxfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22.rt.C22_floor_ok.xxfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: |C22| >= geometry floor 0.5655 (certificate), level xxfine"
+ },
+ "mesh.E2E22.rt.reopt_levels_moved": {
+  "value": 0,
+  "unit": "levels",
+  "source": "out/verify_bem/conv/E2E22_rt.json",
+  "description": "E2E22 room temperature: number of mesh levels at which the re-optimisation moves away from the certified point"
+ },
+ "mesh.E2E22R.k12.stored_rel_vs_certificate": {
+  "value": 5.877076603155729e-12,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin re-evaluated with the stored certified C, Q at the certified point, relative to the certificate"
+ },
+ "mesh.E2E22R.N.coarse": {
+  "value": 24682,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: boundary-element panels per sector at mesh level coarse"
+ },
+ "mesh.E2E22R.C_rel_vs_stored.coarse": {
+  "value": 0.001666348954316764,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level coarse"
+ },
+ "mesh.E2E22R.k12.r_fixed.coarse": {
+  "value": 3.779656676511364e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin at the certified operating point, mesh level coarse"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_cert.coarse": {
+  "value": 0.0003997636586443587,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level coarse) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_xxfine.coarse": {
+  "value": 0.000459221552331579,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level coarse) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.r_reopt.coarse": {
+  "value": 3.779656676511364e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin re-optimised (a2, T) at mesh level coarse"
+ },
+ "mesh.E2E22R.k12.reopt_rel_vs_cert.coarse": {
+  "value": 0.0003997636586443587,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: re-optimised r_lin(level coarse) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.k12.C22_floor_ok.coarse": {
+  "value": false,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: |C22| >= geometry floor 0.5655 (certificate), level coarse"
+ },
+ "mesh.E2E22R.C22.coarse": {
+  "value": 0.565017183296743,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level coarse"
+ },
+ "mesh.E2E22R.Q11_rel_vs_xxfine.coarse": {
+  "value": -0.006072843557178298,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: Q11(level coarse) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22R.N.loop": {
+  "value": 29978,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: boundary-element panels per sector at mesh level loop"
+ },
+ "mesh.E2E22R.C_rel_vs_stored.loop": {
+  "value": 0.0008255659544505055,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level loop"
+ },
+ "mesh.E2E22R.k12.r_fixed.loop": {
+  "value": 3.778700519939454e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin at the certified operating point, mesh level loop"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_cert.loop": {
+  "value": 0.0001466880778637769,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level loop) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_xxfine.loop": {
+  "value": 0.00020613093022325835,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level loop) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.r_reopt.loop": {
+  "value": 3.778700519939454e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin re-optimised (a2, T) at mesh level loop"
+ },
+ "mesh.E2E22R.k12.reopt_rel_vs_cert.loop": {
+  "value": 0.0001466880778637769,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: re-optimised r_lin(level loop) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.k12.C22_floor_ok.loop": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: |C22| >= geometry floor 0.5655 (certificate), level loop"
+ },
+ "mesh.E2E22R.C22.loop": {
+  "value": 0.5660386651994355,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level loop"
+ },
+ "mesh.E2E22R.Q11_rel_vs_xxfine.loop": {
+  "value": -0.0034923769234072033,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: Q11(level loop) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22R.N.cert": {
+  "value": 41116,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: boundary-element panels per sector at mesh level cert"
+ },
+ "mesh.E2E22R.C_rel_vs_stored.cert": {
+  "value": 2.4139888898815886e-21,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level cert"
+ },
+ "mesh.E2E22R.k12.r_fixed.cert": {
+  "value": 3.778146310919217e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin at the certified operating point, mesh level cert"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level cert) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_xxfine.cert": {
+  "value": 5.9434134080493806e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level cert) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.r_reopt.cert": {
+  "value": 3.778146310919217e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin re-optimised (a2, T) at mesh level cert"
+ },
+ "mesh.E2E22R.k12.reopt_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: re-optimised r_lin(level cert) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.k12.C22_floor_ok.cert": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: |C22| >= geometry floor 0.5655 (certificate), level cert"
+ },
+ "mesh.E2E22R.C22.cert": {
+  "value": 0.5665853996006363,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level cert"
+ },
+ "mesh.E2E22R.Q11_rel_vs_xxfine.cert": {
+  "value": -0.0013233596316364338,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: Q11(level cert) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22R.N.xfine": {
+  "value": 47106,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: boundary-element panels per sector at mesh level xfine"
+ },
+ "mesh.E2E22R.C_rel_vs_stored.xfine": {
+  "value": 0.00025560803209059125,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level xfine"
+ },
+ "mesh.E2E22R.k12.r_fixed.xfine": {
+  "value": 3.7780323567209905e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin at the certified operating point, mesh level xfine"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_cert.xfine": {
+  "value": -3.016140425726732e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level xfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_xxfine.xfine": {
+  "value": 2.927093720628271e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level xfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.r_reopt.xfine": {
+  "value": 3.7780323567209905e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin re-optimised (a2, T) at mesh level xfine"
+ },
+ "mesh.E2E22R.k12.reopt_rel_vs_cert.xfine": {
+  "value": -3.016140425726732e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: re-optimised r_lin(level xfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.k12.C22_floor_ok.xfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: |C22| >= geometry floor 0.5655 (certificate), level xfine"
+ },
+ "mesh.E2E22R.C22.xfine": {
+  "value": 0.566744352597932,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level xfine"
+ },
+ "mesh.E2E22R.Q11_rel_vs_xxfine.xfine": {
+  "value": -0.0006246634058393319,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: Q11(level xfine) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22R.N.xxfine": {
+  "value": 56084,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: boundary-element panels per sector at mesh level xxfine"
+ },
+ "mesh.E2E22R.C_rel_vs_stored.xxfine": {
+  "value": 0.0004723264440275772,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level xxfine"
+ },
+ "mesh.E2E22R.k12.r_fixed.xxfine": {
+  "value": 3.777921773409991e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin at the certified operating point, mesh level xxfine"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_cert.xxfine": {
+  "value": -5.943060187418858e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level xxfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.fixed_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin(level xxfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.k12.r_reopt.xxfine": {
+  "value": 3.777921773409991e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: r_lin re-optimised (a2, T) at mesh level xxfine"
+ },
+ "mesh.E2E22R.k12.reopt_rel_vs_cert.xxfine": {
+  "value": -5.943060187418858e-05,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: re-optimised r_lin(level xxfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.k12.C22_floor_ok.xxfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: |C22| >= geometry floor 0.5655 (certificate), level xxfine"
+ },
+ "mesh.E2E22R.C22.xxfine": {
+  "value": 0.5668892236045207,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level xxfine"
+ },
+ "mesh.E2E22R.Q11_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R: Q11(level xxfine) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.E2E22R.k12.reopt_levels_moved": {
+  "value": 0,
+  "unit": "levels",
+  "source": "out/verify_bem/conv/E2E22R_k12.json",
+  "description": "E2E22R 12 K: number of mesh levels at which the re-optimisation moves away from the certified point"
+ },
+ "mesh.E2E22R.rt.stored_rel_vs_certificate": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin re-evaluated with the stored certified C, Q at the certified point, relative to the certificate"
+ },
+ "mesh.E2E22R.rt.r_fixed.coarse": {
+  "value": 0.0002159271750306097,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin at the certified operating point, mesh level coarse"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_cert.coarse": {
+  "value": -0.0016407422463776689,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level coarse) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_xxfine.coarse": {
+  "value": -0.0022284592056592833,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level coarse) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.r_reopt.coarse": {
+  "value": 0.0002159271750306097,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin re-optimised (a2, T) at mesh level coarse"
+ },
+ "mesh.E2E22R.rt.reopt_rel_vs_cert.coarse": {
+  "value": -0.0016407422463776689,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: re-optimised r_lin(level coarse) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.rt.C22_floor_ok.coarse": {
+  "value": false,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: |C22| >= geometry floor 0.5655 (certificate), level coarse"
+ },
+ "mesh.E2E22R.rt.r_fixed.loop": {
+  "value": 0.00021608503634666247,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin at the certified operating point, mesh level loop"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_cert.loop": {
+  "value": -0.0009108558562087588,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level loop) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_xxfine.loop": {
+  "value": -0.0014990024870805696,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level loop) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.r_reopt.loop": {
+  "value": 0.00021608503634666247,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin re-optimised (a2, T) at mesh level loop"
+ },
+ "mesh.E2E22R.rt.reopt_rel_vs_cert.loop": {
+  "value": -0.0009108558562087588,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: re-optimised r_lin(level loop) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.rt.C22_floor_ok.loop": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: |C22| >= geometry floor 0.5655 (certificate), level loop"
+ },
+ "mesh.E2E22R.rt.r_fixed.cert": {
+  "value": 0.0002162820381076656,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin at the certified operating point, mesh level cert"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level cert) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_xxfine.cert": {
+  "value": -0.0005886828360804897,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level cert) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.r_reopt.cert": {
+  "value": 0.0002162820381076656,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin re-optimised (a2, T) at mesh level cert"
+ },
+ "mesh.E2E22R.rt.reopt_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: re-optimised r_lin(level cert) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.rt.C22_floor_ok.cert": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: |C22| >= geometry floor 0.5655 (certificate), level cert"
+ },
+ "mesh.E2E22R.rt.r_fixed.xfine": {
+  "value": 0.00021634957332292907,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin at the certified operating point, mesh level xfine"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_cert.xfine": {
+  "value": 0.00031225531188061595,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level xfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_xxfine.xfine": {
+  "value": -0.00027661134354250994,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level xfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.r_reopt.xfine": {
+  "value": 0.00021634957332292907,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin re-optimised (a2, T) at mesh level xfine"
+ },
+ "mesh.E2E22R.rt.reopt_rel_vs_cert.xfine": {
+  "value": 0.00031225531188061595,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: re-optimised r_lin(level xfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.rt.C22_floor_ok.xfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: |C22| >= geometry floor 0.5655 (certificate), level xfine"
+ },
+ "mesh.E2E22R.rt.r_fixed.xxfine": {
+  "value": 0.00021640943462739663,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin at the certified operating point, mesh level xxfine"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_cert.xxfine": {
+  "value": 0.0005890295876886942,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level xxfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.fixed_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin(level xxfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.E2E22R.rt.r_reopt.xxfine": {
+  "value": 0.00021640943462739663,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: r_lin re-optimised (a2, T) at mesh level xxfine"
+ },
+ "mesh.E2E22R.rt.reopt_rel_vs_cert.xxfine": {
+  "value": 0.0005890295876886942,
+  "unit": "1",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: re-optimised r_lin(level xxfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.E2E22R.rt.C22_floor_ok.xxfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: |C22| >= geometry floor 0.5655 (certificate), level xxfine"
+ },
+ "mesh.E2E22R.rt.reopt_levels_moved": {
+  "value": 0,
+  "unit": "levels",
+  "source": "out/verify_bem/conv/E2E22R_rt.json",
+  "description": "E2E22R room temperature: number of mesh levels at which the re-optimisation moves away from the certified point"
+ },
+ "mesh.seed.k12.stored_rel_vs_certificate": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin re-evaluated with the stored certified C, Q at the certified point, relative to the certificate"
+ },
+ "mesh.seed.N.coarse": {
+  "value": 12827,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: boundary-element panels per sector at mesh level coarse"
+ },
+ "mesh.seed.C_rel_vs_stored.coarse": {
+  "value": 0.001936898256277943,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level coarse"
+ },
+ "mesh.seed.k12.r_fixed.coarse": {
+  "value": 0.00016810190943168722,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin at the certified operating point, mesh level coarse"
+ },
+ "mesh.seed.k12.fixed_rel_vs_cert.coarse": {
+  "value": 0.0011133879813236547,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level coarse) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.fixed_rel_vs_xxfine.coarse": {
+  "value": 0.0015930392785807879,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level coarse) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.r_reopt.coarse": {
+  "value": 0.000162998208211761,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin re-optimised (a2, T) at mesh level coarse"
+ },
+ "mesh.seed.k12.reopt_rel_vs_cert.coarse": {
+  "value": 0.0011086653049192652,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: re-optimised r_lin(level coarse) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.k12.C22_floor_ok.coarse": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: |C22| >= geometry floor 0.5655 (certificate), level coarse"
+ },
+ "mesh.seed.C22.coarse": {
+  "value": 0.5661580345905166,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level coarse"
+ },
+ "mesh.seed.Q11_rel_vs_xxfine.coarse": {
+  "value": -0.0038450988182536783,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: Q11(level coarse) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.seed.N.loop": {
+  "value": 18941,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: boundary-element panels per sector at mesh level loop"
+ },
+ "mesh.seed.C_rel_vs_stored.loop": {
+  "value": 0.0006135592273501337,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level loop"
+ },
+ "mesh.seed.k12.r_fixed.loop": {
+  "value": 0.0001679655213561434,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin at the certified operating point, mesh level loop"
+ },
+ "mesh.seed.k12.fixed_rel_vs_cert.loop": {
+  "value": 0.0003011430231936174,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level loop) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.fixed_rel_vs_xxfine.loop": {
+  "value": 0.0007804051593902628,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level loop) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.r_reopt.loop": {
+  "value": 0.00016286654859549215,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin re-optimised (a2, T) at mesh level loop"
+ },
+ "mesh.seed.k12.reopt_rel_vs_cert.loop": {
+  "value": 0.00030003320912208586,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: re-optimised r_lin(level loop) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.k12.C22_floor_ok.loop": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: |C22| >= geometry floor 0.5655 (certificate), level loop"
+ },
+ "mesh.seed.C22.loop": {
+  "value": 0.566706576174744,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level loop"
+ },
+ "mesh.seed.Q11_rel_vs_xxfine.loop": {
+  "value": -0.0014467887401723445,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: Q11(level loop) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.seed.N.cert": {
+  "value": 30850,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: boundary-element panels per sector at mesh level cert"
+ },
+ "mesh.seed.C_rel_vs_stored.cert": {
+  "value": 4.010296450983379e-21,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level cert"
+ },
+ "mesh.seed.k12.r_fixed.cert": {
+  "value": 0.00016791495493897365,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin at the certified operating point, mesh level cert"
+ },
+ "mesh.seed.k12.fixed_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level cert) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.fixed_rel_vs_xxfine.cert": {
+  "value": 0.00047911785319776357,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level cert) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.r_reopt.cert": {
+  "value": 0.00016281769787909563,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin re-optimised (a2, T) at mesh level cert"
+ },
+ "mesh.seed.k12.reopt_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: re-optimised r_lin(level cert) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.k12.C22_floor_ok.cert": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: |C22| >= geometry floor 0.5655 (certificate), level cert"
+ },
+ "mesh.seed.C22.cert": {
+  "value": 0.5669906580937771,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level cert"
+ },
+ "mesh.seed.Q11_rel_vs_xxfine.cert": {
+  "value": -0.001982853747990343,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: Q11(level cert) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.seed.N.xfine": {
+  "value": 37360,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: boundary-element panels per sector at mesh level xfine"
+ },
+ "mesh.seed.C_rel_vs_stored.xfine": {
+  "value": 0.0002785143986062441,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level xfine"
+ },
+ "mesh.seed.k12.r_fixed.xfine": {
+  "value": 0.00016791595888281742,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin at the certified operating point, mesh level xfine"
+ },
+ "mesh.seed.k12.fixed_rel_vs_cert.xfine": {
+  "value": 5.978882846591205e-06,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level xfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.fixed_rel_vs_xxfine.xfine": {
+  "value": 0.0004850996006338093,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level xfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.r_reopt.xfine": {
+  "value": 0.0001628184318124015,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin re-optimised (a2, T) at mesh level xfine"
+ },
+ "mesh.seed.k12.reopt_rel_vs_cert.xfine": {
+  "value": 4.507699810529786e-06,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: re-optimised r_lin(level xfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.k12.C22_floor_ok.xfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: |C22| >= geometry floor 0.5655 (certificate), level xfine"
+ },
+ "mesh.seed.C22.xfine": {
+  "value": 0.567072822056835,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level xfine"
+ },
+ "mesh.seed.Q11_rel_vs_xxfine.xfine": {
+  "value": 0.00010485408398075435,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: Q11(level xfine) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.seed.N.xxfine": {
+  "value": 47156,
+  "unit": "panels per 90-degree sector",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: boundary-element panels per sector at mesh level xxfine"
+ },
+ "mesh.seed.C_rel_vs_stored.xxfine": {
+  "value": 0.0005794028331583584,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: max |C_level - C_stored| / max |C_stored| over the order-8 multipole matrix, level xxfine"
+ },
+ "mesh.seed.k12.r_fixed.xxfine": {
+  "value": 0.00016783454241332016,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin at the certified operating point, mesh level xxfine"
+ },
+ "mesh.seed.k12.fixed_rel_vs_cert.xxfine": {
+  "value": -0.0004788884092111756,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level xxfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.fixed_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin(level xxfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.k12.r_reopt.xxfine": {
+  "value": 0.00016274009101981539,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: r_lin re-optimised (a2, T) at mesh level xxfine"
+ },
+ "mesh.seed.k12.reopt_rel_vs_cert.xxfine": {
+  "value": -0.0004766487936579411,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: re-optimised r_lin(level xxfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.k12.C22_floor_ok.xxfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: |C22| >= geometry floor 0.5655 (certificate), level xxfine"
+ },
+ "mesh.seed.C22.xxfine": {
+  "value": 0.5671462737500538,
+  "unit": "code units (rf_coeffs)",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: |C22| (RF radial quadrupole coefficient of the multipole solution, code units of rf_coeffs; certificate floor 0.5655), mesh level xxfine"
+ },
+ "mesh.seed.Q11_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed: Q11(level xxfine) / Q11(xxfine) - 1 (surface-noise tensor element of a1)"
+ },
+ "mesh.seed.k12.reopt_levels_moved": {
+  "value": 5,
+  "unit": "levels",
+  "source": "out/verify_bem/conv/seed_k12.json",
+  "description": "seed 12 K: number of mesh levels at which the re-optimisation moves away from the certified point"
+ },
+ "mesh.seed.rt.stored_rel_vs_certificate": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin re-evaluated with the stored certified C, Q at the certified point, relative to the certificate"
+ },
+ "mesh.seed.rt.r_fixed.coarse": {
+  "value": 0.0009443742102544099,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin at the certified operating point, mesh level coarse"
+ },
+ "mesh.seed.rt.fixed_rel_vs_cert.coarse": {
+  "value": -0.0012729525341409476,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level coarse) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.fixed_rel_vs_xxfine.coarse": {
+  "value": -0.002858778583444521,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level coarse) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.r_reopt.coarse": {
+  "value": 0.0009088920433133376,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin re-optimised (a2, T) at mesh level coarse"
+ },
+ "mesh.seed.rt.reopt_rel_vs_cert.coarse": {
+  "value": -0.0012513827107986097,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: re-optimised r_lin(level coarse) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.rt.C22_floor_ok.coarse": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: |C22| >= geometry floor 0.5655 (certificate), level coarse"
+ },
+ "mesh.seed.rt.r_fixed.loop": {
+  "value": 0.0009461080346509287,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin at the certified operating point, mesh level loop"
+ },
+ "mesh.seed.rt.fixed_rel_vs_cert.loop": {
+  "value": 0.0005606609863859635,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level loop) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.fixed_rel_vs_xxfine.loop": {
+  "value": -0.0010280765612018516,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level loop) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.r_reopt.loop": {
+  "value": 0.0009105396001405405,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin re-optimised (a2, T) at mesh level loop"
+ },
+ "mesh.seed.rt.reopt_rel_vs_cert.loop": {
+  "value": 0.0005590579407397378,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: re-optimised r_lin(level loop) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.rt.C22_floor_ok.loop": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: |C22| >= geometry floor 0.5655 (certificate), level loop"
+ },
+ "mesh.seed.rt.r_fixed.cert": {
+  "value": 0.0009455778860206475,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin at the certified operating point, mesh level cert"
+ },
+ "mesh.seed.rt.fixed_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level cert) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.fixed_rel_vs_xxfine.cert": {
+  "value": -0.0015878473035524365,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level cert) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.r_reopt.cert": {
+  "value": 0.0009100308401730236,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin re-optimised (a2, T) at mesh level cert"
+ },
+ "mesh.seed.rt.reopt_rel_vs_cert.cert": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: re-optimised r_lin(level cert) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.rt.C22_floor_ok.cert": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: |C22| >= geometry floor 0.5655 (certificate), level cert"
+ },
+ "mesh.seed.rt.r_fixed.xfine": {
+  "value": 0.0009472796695999691,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin at the certified operating point, mesh level xfine"
+ },
+ "mesh.seed.rt.fixed_rel_vs_cert.xfine": {
+  "value": 0.0017997286151469893,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level xfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.fixed_rel_vs_xxfine.xfine": {
+  "value": 0.00020902361736574449,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level xfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.r_reopt.xfine": {
+  "value": 0.0009116530130314065,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin re-optimised (a2, T) at mesh level xfine"
+ },
+ "mesh.seed.rt.reopt_rel_vs_cert.xfine": {
+  "value": 0.0017825471256276426,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: re-optimised r_lin(level xfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.rt.C22_floor_ok.xfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: |C22| >= geometry floor 0.5655 (certificate), level xfine"
+ },
+ "mesh.seed.rt.r_fixed.xxfine": {
+  "value": 0.0009470817071555984,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin at the certified operating point, mesh level xxfine"
+ },
+ "mesh.seed.rt.fixed_rel_vs_cert.xxfine": {
+  "value": 0.0015903725723531714,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level xxfine) / r_lin(cert level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.fixed_rel_vs_xxfine.xxfine": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin(level xxfine) / r_lin(xxfine level) - 1 at the certified operating point"
+ },
+ "mesh.seed.rt.r_reopt.xxfine": {
+  "value": 0.0009114628875303338,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: r_lin re-optimised (a2, T) at mesh level xxfine"
+ },
+ "mesh.seed.rt.reopt_rel_vs_cert.xxfine": {
+  "value": 0.0015736250840003851,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: re-optimised r_lin(level xxfine) / re-optimised r_lin(cert level) - 1"
+ },
+ "mesh.seed.rt.C22_floor_ok.xxfine": {
+  "value": true,
+  "unit": "bool",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: |C22| >= geometry floor 0.5655 (certificate), level xxfine"
+ },
+ "mesh.seed.rt.reopt_levels_moved": {
+  "value": 5,
+  "unit": "levels",
+  "source": "out/verify_bem/conv/seed_rt.json",
+  "description": "seed room temperature: number of mesh levels at which the re-optimisation moves away from the certified point"
+ },
+ "mesh.gain_fixed.E2E22.k12.coarse": {
+  "value": 4.2398655066676945,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22, certified point), both at mesh level coarse"
+ },
+ "mesh.gain_reopt.E2E22.k12.coarse": {
+  "value": 4.111139980396998,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level coarse"
+ },
+ "mesh.gain_fixed.E2E22.k12.loop": {
+  "value": 4.2368649335586825,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22, certified point), both at mesh level loop"
+ },
+ "mesh.gain_reopt.E2E22.k12.loop": {
+  "value": 4.108245329294977,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level loop"
+ },
+ "mesh.gain_fixed.E2E22.k12.cert": {
+  "value": 4.236017392990498,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22, certified point), both at mesh level cert"
+ },
+ "mesh.gain_reopt.E2E22.k12.cert": {
+  "value": 4.107428074844093,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level cert"
+ },
+ "mesh.gain_fixed.E2E22.k12.xfine": {
+  "value": 4.235849363122738,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22, certified point), both at mesh level xfine"
+ },
+ "mesh.gain_reopt.E2E22.k12.xfine": {
+  "value": 4.107259103219028,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level xfine"
+ },
+ "mesh.gain_fixed.E2E22.k12.xxfine": {
+  "value": 4.233805097475776,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22, certified point), both at mesh level xxfine"
+ },
+ "mesh.gain_reopt.E2E22.k12.xxfine": {
+  "value": 4.105292134836976,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level xxfine"
+ },
+ "mesh.gain_fixed.E2E22.k12.max_rel_change_vs_cert": {
+  "value": 0.0009084272608426147,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22_k12.json",
+  "description": "12 K: max over mesh levels of |gain(level) / gain(cert) - 1|, E2E22 vs seed at certified points"
+ },
+ "mesh.gain_fixed.E2E22R.k12.coarse": {
+  "value": 4.447544415246886,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22R, certified point), both at mesh level coarse"
+ },
+ "mesh.gain_reopt.E2E22R.k12.coarse": {
+  "value": 4.312513600103196,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level coarse"
+ },
+ "mesh.gain_fixed.E2E22R.k12.loop": {
+  "value": 4.44506042407496,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22R, certified point), both at mesh level loop"
+ },
+ "mesh.gain_reopt.E2E22R.k12.loop": {
+  "value": 4.3101205754750245,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level loop"
+ },
+ "mesh.gain_fixed.E2E22R.k12.cert": {
+  "value": 4.444374069201152,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22R, certified point), both at mesh level cert"
+ },
+ "mesh.gain_reopt.E2E22R.k12.cert": {
+  "value": 4.309459837712911,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level cert"
+ },
+ "mesh.gain_fixed.E2E22R.k12.xfine": {
+  "value": 4.44453469500071,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22R, certified point), both at mesh level xfine"
+ },
+ "mesh.gain_reopt.E2E22R.k12.xfine": {
+  "value": 4.309609247330904,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level xfine"
+ },
+ "mesh.gain_fixed.E2E22R.k12.xxfine": {
+  "value": 4.442509731000358,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: r(seed, certified point) / r(E2E22R, certified point), both at mesh level xxfine"
+ },
+ "mesh.gain_reopt.E2E22R.k12.xxfine": {
+  "value": 4.307661745810171,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level xxfine"
+ },
+ "mesh.gain_fixed.E2E22R.k12.max_rel_change_vs_cert": {
+  "value": 0.0007133391556088942,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_k12.json + conv/E2E22R_k12.json",
+  "description": "12 K: max over mesh levels of |gain(level) / gain(cert) - 1|, E2E22R vs seed at certified points"
+ },
+ "mesh.gain_fixed.E2E22.rt.coarse": {
+  "value": 3.3033987000640117,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22, certified point), both at mesh level coarse"
+ },
+ "mesh.gain_reopt.E2E22.rt.coarse": {
+  "value": 3.179282917489839,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level coarse"
+ },
+ "mesh.gain_fixed.E2E22.rt.loop": {
+  "value": 3.2960478178942205,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22, certified point), both at mesh level loop"
+ },
+ "mesh.gain_reopt.E2E22.rt.loop": {
+  "value": 3.172134631809575,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level loop"
+ },
+ "mesh.gain_fixed.E2E22.rt.cert": {
+  "value": 3.289120097434539,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22, certified point), both at mesh level cert"
+ },
+ "mesh.gain_reopt.E2E22.rt.cert": {
+  "value": 3.165472426914362,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level cert"
+ },
+ "mesh.gain_fixed.E2E22.rt.xfine": {
+  "value": 3.2899860768064304,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22, certified point), both at mesh level xfine"
+ },
+ "mesh.gain_reopt.E2E22.rt.xfine": {
+  "value": 3.166251547463862,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level xfine"
+ },
+ "mesh.gain_fixed.E2E22.rt.xxfine": {
+  "value": 3.2871122884594954,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22, certified point), both at mesh level xxfine"
+ },
+ "mesh.gain_reopt.E2E22.rt.xxfine": {
+  "value": 3.1634872001423857,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22), both at mesh level xxfine"
+ },
+ "mesh.gain_fixed.E2E22.rt.max_rel_change_vs_cert": {
+  "value": 0.0043411618324942225,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22_rt.json",
+  "description": "room temperature: max over mesh levels of |gain(level) / gain(cert) - 1|, E2E22 vs seed at certified points"
+ },
+ "mesh.gain_fixed.E2E22R.rt.coarse": {
+  "value": 4.373577388397435,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22R, certified point), both at mesh level coarse"
+ },
+ "mesh.gain_reopt.E2E22R.rt.coarse": {
+  "value": 4.209252694499864,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level coarse"
+ },
+ "mesh.gain_fixed.E2E22R.rt.loop": {
+  "value": 4.378406069419354,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22R, certified point), both at mesh level loop"
+ },
+ "mesh.gain_reopt.E2E22R.rt.loop": {
+  "value": 4.213802193502068,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level loop"
+ },
+ "mesh.gain_fixed.E2E22R.rt.cert": {
+  "value": 4.3719667814020555,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22R, certified point), both at mesh level cert"
+ },
+ "mesh.gain_reopt.E2E22R.rt.cert": {
+  "value": 4.207611728348928,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level cert"
+ },
+ "mesh.gain_fixed.E2E22R.rt.xfine": {
+  "value": 4.378467935252336,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22R, certified point), both at mesh level xfine"
+ },
+ "mesh.gain_reopt.E2E22R.rt.xfine": {
+  "value": 4.213796214289959,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level xfine"
+ },
+ "mesh.gain_fixed.E2E22R.rt.xxfine": {
+  "value": 4.3763420425095525,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: r(seed, certified point) / r(E2E22R, certified point), both at mesh level xxfine"
+ },
+ "mesh.gain_reopt.E2E22R.rt.xxfine": {
+  "value": 4.2117520851142505,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: re-optimised r(seed) / re-optimised r(E2E22R), both at mesh level xxfine"
+ },
+ "mesh.gain_fixed.E2E22R.rt.max_rel_change_vs_cert": {
+  "value": 0.001487008976814641,
+  "unit": "1",
+  "source": "out/verify_bem/conv/seed_rt.json + conv/E2E22R_rt.json",
+  "description": "room temperature: max over mesh levels of |gain(level) / gain(cert) - 1|, E2E22R vs seed at certified points"
+ },
+ "mesh.max_abs_cert_vs_xxfine": {
+  "value": 0.0021973175635591202,
+  "unit": "1",
+  "source": "out/verify_bem/conv/*.json",
+  "description": "max over designs (E2E22, E2E22R, seed) and environments of |r(cert) / r(xxfine) - 1| at the certified points"
+ },
+ "walk.seed.k12.r_best": {
+  "value": 0.00016281769787909563,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_k12.json",
+  "description": "seed 12 K: r_lin at the minimum of the certifier step lattice (grid walk)"
+ },
+ "walk.seed.k12.rel_best_vs_cert_point": {
+  "value": -0.03035618275769747,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_k12.json",
+  "description": "seed 12 K: lattice-minimum r_lin / r_lin at the seed certificate point - 1"
+ },
+ "walk.seed.k12.a2_best_C2ref": {
+  "value": 1.0812,
+  "unit": "C2ref",
+  "source": "out/verify_bem/conv/walk_seed_k12.json",
+  "description": "seed 12 K: a2 at the lattice minimum"
+ },
+ "walk.seed.k12.T_best_us": {
+  "value": 41.27749999999999,
+  "unit": "us",
+  "source": "out/verify_bem/conv/walk_seed_k12.json",
+  "description": "seed 12 K: MS-pulse duration T at the lattice minimum"
+ },
+ "walk.gain_vs_seed_lattice_min.E2E22.k12": {
+  "value": 4.107428074844093,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_k12.json",
+  "description": "12 K: r(seed at its lattice minimum) / r(E2E22 at its certified point)"
+ },
+ "walk.gain_vs_seed_cert_point.E2E22.k12": {
+  "value": 4.236017392990498,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_k12.json",
+  "description": "12 K: r(seed at its certificate point) / r(E2E22 at its certified point)"
+ },
+ "walk.gain_vs_seed_lattice_min.E2E22R.k12": {
+  "value": 4.309459837712911,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_k12.json",
+  "description": "12 K: r(seed at its lattice minimum) / r(E2E22R at its certified point)"
+ },
+ "walk.gain_vs_seed_cert_point.E2E22R.k12": {
+  "value": 4.444374069201152,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_k12.json",
+  "description": "12 K: r(seed at its certificate point) / r(E2E22R at its certified point)"
+ },
+ "walk.seed.rt.r_best": {
+  "value": 0.0009100308401730236,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_rt.json",
+  "description": "seed room temperature: r_lin at the minimum of the certifier step lattice (grid walk)"
+ },
+ "walk.seed.rt.rel_best_vs_cert_point": {
+  "value": -0.037592932716753125,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_rt.json",
+  "description": "seed room temperature: lattice-minimum r_lin / r_lin at the seed certificate point - 1"
+ },
+ "walk.seed.rt.a2_best_C2ref": {
+  "value": 1.0812,
+  "unit": "C2ref",
+  "source": "out/verify_bem/conv/walk_seed_rt.json",
+  "description": "seed room temperature: a2 at the lattice minimum"
+ },
+ "walk.seed.rt.T_best_us": {
+  "value": 23.144531249999996,
+  "unit": "us",
+  "source": "out/verify_bem/conv/walk_seed_rt.json",
+  "description": "seed room temperature: MS-pulse duration T at the lattice minimum"
+ },
+ "walk.gain_vs_seed_lattice_min.E2E22.rt": {
+  "value": 3.165472426914362,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_rt.json",
+  "description": "room temperature: r(seed at its lattice minimum) / r(E2E22 at its certified point)"
+ },
+ "walk.gain_vs_seed_cert_point.E2E22.rt": {
+  "value": 3.289120097434539,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_rt.json",
+  "description": "room temperature: r(seed at its certificate point) / r(E2E22 at its certified point)"
+ },
+ "walk.gain_vs_seed_lattice_min.E2E22R.rt": {
+  "value": 4.207611728348928,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_rt.json",
+  "description": "room temperature: r(seed at its lattice minimum) / r(E2E22R at its certified point)"
+ },
+ "walk.gain_vs_seed_cert_point.E2E22R.rt": {
+  "value": 4.3719667814020555,
+  "unit": "1",
+  "source": "out/verify_bem/conv/walk_seed_rt.json",
+  "description": "room temperature: r(seed at its certificate point) / r(E2E22R at its certified point)"
+ },
+ "order.E2E22.k12.rel_L4_vs_L8": {
+  "value": 2.0053565918942695e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 12 K: r_lin with multipoles truncated at order 4, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22.k12.rel_L5_vs_L8": {
+  "value": -7.52008721960351e-09,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 12 K: r_lin with multipoles truncated at order 5, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22.k12.rel_L6_vs_L8": {
+  "value": -2.8007596242218824e-12,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 12 K: r_lin with multipoles truncated at order 6, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22.k12.rel_L7_vs_L8": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 12 K: r_lin with multipoles truncated at order 7, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22.k12.kerr_var_rel_L10_vs_L8": {
+  "value": 8.299028131375508e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 12 K: gate-mode Kerr frequency variance with multipoles through order 10 relative to order 8"
+ },
+ "order.E2E22.k12.max_rel_f_L10_vs_L8": {
+  "value": 7.982503547054876e-14,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 12 K: max over the twelve modes of |f(order 10) / f(order 8) - 1|"
+ },
+ "order.E2E22.k12.L8_rebuild_vs_objective": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 12 K: Kerr variance of the standalone order-8 rebuild relative to the objective's own value (consistency)"
+ },
+ "order.E2E22.rt.rel_L4_vs_L8": {
+  "value": 6.429051357947912e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 room temperature: r_lin with multipoles truncated at order 4, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22.rt.rel_L5_vs_L8": {
+  "value": -2.5806263237448945e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 room temperature: r_lin with multipoles truncated at order 5, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22.rt.rel_L6_vs_L8": {
+  "value": -1.3130163623031876e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 room temperature: r_lin with multipoles truncated at order 6, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22.rt.rel_L7_vs_L8": {
+  "value": -1.1585177261963508e-12,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 room temperature: r_lin with multipoles truncated at order 7, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22.rt.kerr_var_rel_L10_vs_L8": {
+  "value": -9.159661917834683e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 room temperature: gate-mode Kerr frequency variance with multipoles through order 10 relative to order 8"
+ },
+ "order.E2E22.rt.max_rel_f_L10_vs_L8": {
+  "value": 7.394085344003543e-14,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 room temperature: max over the twelve modes of |f(order 10) / f(order 8) - 1|"
+ },
+ "order.E2E22.rt.L8_rebuild_vs_objective": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22.json",
+  "description": "E2E22 room temperature: Kerr variance of the standalone order-8 rebuild relative to the objective's own value (consistency)"
+ },
+ "order.E2E22R.k12.rel_L4_vs_L8": {
+  "value": 2.9596964656875002e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R 12 K: r_lin with multipoles truncated at order 4, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22R.k12.rel_L5_vs_L8": {
+  "value": -7.49915152198355e-09,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R 12 K: r_lin with multipoles truncated at order 5, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22R.k12.rel_L6_vs_L8": {
+  "value": 5.877076603155729e-12,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R 12 K: r_lin with multipoles truncated at order 6, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22R.k12.rel_L7_vs_L8": {
+  "value": 5.877076603155729e-12,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R 12 K: r_lin with multipoles truncated at order 7, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22R.k12.kerr_var_rel_L10_vs_L8": {
+  "value": 5.6146642890553267e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R 12 K: gate-mode Kerr frequency variance with multipoles through order 10 relative to order 8"
+ },
+ "order.E2E22R.k12.max_rel_f_L10_vs_L8": {
+  "value": 4.418687638008123e-14,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R 12 K: max over the twelve modes of |f(order 10) / f(order 8) - 1|"
+ },
+ "order.E2E22R.k12.L8_rebuild_vs_objective": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R 12 K: Kerr variance of the standalone order-8 rebuild relative to the objective's own value (consistency)"
+ },
+ "order.E2E22R.rt.rel_L4_vs_L8": {
+  "value": 7.21740829323636e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R room temperature: r_lin with multipoles truncated at order 4, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22R.rt.rel_L5_vs_L8": {
+  "value": -1.1690392542895722e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R room temperature: r_lin with multipoles truncated at order 5, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22R.rt.rel_L6_vs_L8": {
+  "value": 2.4126034503524352e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R room temperature: r_lin with multipoles truncated at order 6, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22R.rt.rel_L7_vs_L8": {
+  "value": 6.673106511811966e-12,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R room temperature: r_lin with multipoles truncated at order 7, relative to order 8, certified point, cert mesh"
+ },
+ "order.E2E22R.rt.kerr_var_rel_L10_vs_L8": {
+  "value": -3.026334738365222e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R room temperature: gate-mode Kerr frequency variance with multipoles through order 10 relative to order 8"
+ },
+ "order.E2E22R.rt.max_rel_f_L10_vs_L8": {
+  "value": 2.930988785010413e-14,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R room temperature: max over the twelve modes of |f(order 10) / f(order 8) - 1|"
+ },
+ "order.E2E22R.rt.L8_rebuild_vs_objective": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_E2E22R.json",
+  "description": "E2E22R room temperature: Kerr variance of the standalone order-8 rebuild relative to the objective's own value (consistency)"
+ },
+ "order.seed.k12.rel_L4_vs_L8": {
+  "value": 4.6015604437954494e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed 12 K: r_lin with multipoles truncated at order 4, relative to order 8, certified point, cert mesh"
+ },
+ "order.seed.k12.rel_L5_vs_L8": {
+  "value": -3.3531832088762314e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed 12 K: r_lin with multipoles truncated at order 5, relative to order 8, certified point, cert mesh"
+ },
+ "order.seed.k12.rel_L6_vs_L8": {
+  "value": 4.562150657250186e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed 12 K: r_lin with multipoles truncated at order 6, relative to order 8, certified point, cert mesh"
+ },
+ "order.seed.k12.rel_L7_vs_L8": {
+  "value": -1.9835466602557972e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed 12 K: r_lin with multipoles truncated at order 7, relative to order 8, certified point, cert mesh"
+ },
+ "order.seed.k12.kerr_var_rel_L10_vs_L8": {
+  "value": 7.041145444475205e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed 12 K: gate-mode Kerr frequency variance with multipoles through order 10 relative to order 8"
+ },
+ "order.seed.k12.max_rel_f_L10_vs_L8": {
+  "value": 5.297984273511247e-13,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed 12 K: max over the twelve modes of |f(order 10) / f(order 8) - 1|"
+ },
+ "order.seed.k12.L8_rebuild_vs_objective": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed 12 K: Kerr variance of the standalone order-8 rebuild relative to the objective's own value (consistency)"
+ },
+ "order.seed.rt.rel_L4_vs_L8": {
+  "value": 7.049998895780618e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed room temperature: r_lin with multipoles truncated at order 4, relative to order 8, certified point, cert mesh"
+ },
+ "order.seed.rt.rel_L5_vs_L8": {
+  "value": -4.959241306501383e-08,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed room temperature: r_lin with multipoles truncated at order 5, relative to order 8, certified point, cert mesh"
+ },
+ "order.seed.rt.rel_L6_vs_L8": {
+  "value": 7.021250247873922e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed room temperature: r_lin with multipoles truncated at order 6, relative to order 8, certified point, cert mesh"
+ },
+ "order.seed.rt.rel_L7_vs_L8": {
+  "value": -3.0644597970308496e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed room temperature: r_lin with multipoles truncated at order 7, relative to order 8, certified point, cert mesh"
+ },
+ "order.seed.rt.kerr_var_rel_L10_vs_L8": {
+  "value": 7.375589028413287e-11,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed room temperature: gate-mode Kerr frequency variance with multipoles through order 10 relative to order 8"
+ },
+ "order.seed.rt.max_rel_f_L10_vs_L8": {
+  "value": 5.297984273511247e-13,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed room temperature: max over the twelve modes of |f(order 10) / f(order 8) - 1|"
+ },
+ "order.seed.rt.L8_rebuild_vs_objective": {
+  "value": 0.0,
+  "unit": "1",
+  "source": "out/verify_bem/conv/order_seed.json",
+  "description": "seed room temperature: Kerr variance of the standalone order-8 rebuild relative to the objective's own value (consistency)"
+ },
+ "kerr.E2E22.k12.gap0_kHz": {
+  "value": 3317.287205861946,
+  "unit": "kHz",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: 2 f_zz - f_g at the certified point"
+ },
+ "kerr.E2E22.k12.chi_PT3_Hz": {
+  "value": -60.02521336080227,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: chi(gate, zigzag x), second-order PT on 3 modes"
+ },
+ "kerr.E2E22.k12.chi_BF3_Hz": {
+  "value": -60.025319884563366,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: chi(gate, zigzag x), brute-force diagonalisation on 3 modes"
+ },
+ "kerr.E2E22.k12.rel_BF_vs_PT": {
+  "value": 1.7746502700699551e-06,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: brute force / PT - 1 at the certified gap"
+ },
+ "kerr.E2E22.k12.chi_PT12_Hz": {
+  "value": -42.44589462909225,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: chi(gate, zigzag x), second-order PT over all twelve modes (value used by the objective)"
+ },
+ "kerr.E2E22.k12.var_share_zigzag": {
+  "value": 0.9334079923415058,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: fraction of the gate-mode Kerr variance sum_k chi_gk^2 n_k (n_k+1) carried by the two zigzag modes"
+ },
+ "kerr.E2E22.k12.cutoff_rel": {
+  "value": -3.940804793600705e-09,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: change of the brute-force chi when the Fock cutoff is raised to (9, 11, 11)"
+ },
+ "kerr.E2E22.k12.rel_BF_vs_PT_gap+1000kHz": {
+  "value": -5.063492113699386e-05,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +1000 kHz"
+ },
+ "kerr.E2E22.k12.rel_BF_vs_PT_gap+300kHz": {
+  "value": -0.000713803486891762,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +300 kHz"
+ },
+ "kerr.E2E22.k12.rel_BF_vs_PT_gap+100kHz": {
+  "value": -0.00602473008032578,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +100 kHz"
+ },
+ "kerr.E2E22.k12.rel_BF_vs_PT_gap+30kHz": {
+  "value": -0.05737832575503654,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +30 kHz"
+ },
+ "kerr.E2E22.k12.rel_BF_vs_PT_gap-30kHz": {
+  "value": -0.05170268573716286,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of -30 kHz"
+ },
+ "kerr.E2E22.k12.rel_BF_vs_PT_gap-100kHz": {
+  "value": -0.003749638017885304,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of -100 kHz"
+ },
+ "kerr.E2E22.rt.gap0_kHz": {
+  "value": 2980.2820712483763,
+  "unit": "kHz",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: 2 f_zz - f_g at the certified point"
+ },
+ "kerr.E2E22.rt.chi_PT3_Hz": {
+  "value": -65.67629477313645,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: chi(gate, zigzag x), second-order PT on 3 modes"
+ },
+ "kerr.E2E22.rt.chi_BF3_Hz": {
+  "value": -65.67632057294118,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: chi(gate, zigzag x), brute-force diagonalisation on 3 modes"
+ },
+ "kerr.E2E22.rt.rel_BF_vs_PT": {
+  "value": 3.928328298208328e-07,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: brute force / PT - 1 at the certified gap"
+ },
+ "kerr.E2E22.rt.chi_PT12_Hz": {
+  "value": -46.84196676351451,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: chi(gate, zigzag x), second-order PT over all twelve modes (value used by the objective)"
+ },
+ "kerr.E2E22.rt.var_share_zigzag": {
+  "value": 0.9399605951583674,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: fraction of the gate-mode Kerr variance sum_k chi_gk^2 n_k (n_k+1) carried by the two zigzag modes"
+ },
+ "kerr.E2E22.rt.cutoff_rel": {
+  "value": 6.098876959015342e-10,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: change of the brute-force chi when the Fock cutoff is raised to (9, 11, 11)"
+ },
+ "kerr.E2E22.rt.rel_BF_vs_PT_gap+1000kHz": {
+  "value": -6.150010272776285e-05,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +1000 kHz"
+ },
+ "kerr.E2E22.rt.rel_BF_vs_PT_gap+300kHz": {
+  "value": -0.0008282494614714198,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +300 kHz"
+ },
+ "kerr.E2E22.rt.rel_BF_vs_PT_gap+100kHz": {
+  "value": -0.00688462412553692,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +100 kHz"
+ },
+ "kerr.E2E22.rt.rel_BF_vs_PT_gap+30kHz": {
+  "value": -0.06450761185200016,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +30 kHz"
+ },
+ "kerr.E2E22.rt.rel_BF_vs_PT_gap-30kHz": {
+  "value": -0.05790820974331368,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of -30 kHz"
+ },
+ "kerr.E2E22.rt.rel_BF_vs_PT_gap-100kHz": {
+  "value": -0.004232338083513754,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22 room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of -100 kHz"
+ },
+ "kerr.E2E22R.k12.gap0_kHz": {
+  "value": 3349.9986556596346,
+  "unit": "kHz",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: 2 f_zz - f_g at the certified point"
+ },
+ "kerr.E2E22R.k12.chi_PT3_Hz": {
+  "value": -58.92079967252306,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: chi(gate, zigzag x), second-order PT on 3 modes"
+ },
+ "kerr.E2E22R.k12.chi_BF3_Hz": {
+  "value": -58.92091086111855,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: chi(gate, zigzag x), brute-force diagonalisation on 3 modes"
+ },
+ "kerr.E2E22R.k12.rel_BF_vs_PT": {
+  "value": 1.887085649077136e-06,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: brute force / PT - 1 at the certified gap"
+ },
+ "kerr.E2E22R.k12.chi_PT12_Hz": {
+  "value": -41.616948867630555,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: chi(gate, zigzag x), second-order PT over all twelve modes (value used by the objective)"
+ },
+ "kerr.E2E22R.k12.var_share_zigzag": {
+  "value": 0.9329977615809604,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: fraction of the gate-mode Kerr variance sum_k chi_gk^2 n_k (n_k+1) carried by the two zigzag modes"
+ },
+ "kerr.E2E22R.k12.cutoff_rel": {
+  "value": 1.8178576421945536e-09,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: change of the brute-force chi when the Fock cutoff is raised to (9, 11, 11)"
+ },
+ "kerr.E2E22R.k12.rel_BF_vs_PT_gap+1000kHz": {
+  "value": -4.857808036140554e-05,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +1000 kHz"
+ },
+ "kerr.E2E22R.k12.rel_BF_vs_PT_gap+300kHz": {
+  "value": -0.0006912447385396536,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +300 kHz"
+ },
+ "kerr.E2E22R.k12.rel_BF_vs_PT_gap+100kHz": {
+  "value": -0.005849716610254463,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +100 kHz"
+ },
+ "kerr.E2E22R.k12.rel_BF_vs_PT_gap+30kHz": {
+  "value": -0.055874756954129357,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +30 kHz"
+ },
+ "kerr.E2E22R.k12.rel_BF_vs_PT_gap-30kHz": {
+  "value": -0.050345469886198924,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of -30 kHz"
+ },
+ "kerr.E2E22R.k12.rel_BF_vs_PT_gap-100kHz": {
+  "value": -0.0036343465934599584,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R 12 K: brute force / PT - 1 with the zigzag frequencies shifted to a gap of -100 kHz"
+ },
+ "kerr.E2E22R.rt.gap0_kHz": {
+  "value": 2267.5949496226835,
+  "unit": "kHz",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: 2 f_zz - f_g at the certified point"
+ },
+ "kerr.E2E22R.rt.chi_PT3_Hz": {
+  "value": -79.46323896681335,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: chi(gate, zigzag x), second-order PT on 3 modes"
+ },
+ "kerr.E2E22R.rt.chi_BF3_Hz": {
+  "value": -79.4625760503397,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: chi(gate, zigzag x), brute-force diagonalisation on 3 modes"
+ },
+ "kerr.E2E22R.rt.rel_BF_vs_PT": {
+  "value": -8.34242955938258e-06,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: brute force / PT - 1 at the certified gap"
+ },
+ "kerr.E2E22R.rt.chi_PT12_Hz": {
+  "value": -57.99694399959667,
+  "unit": "Hz per quantum",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: chi(gate, zigzag x), second-order PT over all twelve modes (value used by the objective)"
+ },
+ "kerr.E2E22R.rt.var_share_zigzag": {
+  "value": 0.9451224004571812,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: fraction of the gate-mode Kerr variance sum_k chi_gk^2 n_k (n_k+1) carried by the two zigzag modes"
+ },
+ "kerr.E2E22R.rt.cutoff_rel": {
+  "value": -1.968889273840091e-09,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: change of the brute-force chi when the Fock cutoff is raised to (9, 11, 11)"
+ },
+ "kerr.E2E22R.rt.rel_BF_vs_PT_gap+1000kHz": {
+  "value": -8.892938785720617e-05,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +1000 kHz"
+ },
+ "kerr.E2E22R.rt.rel_BF_vs_PT_gap+300kHz": {
+  "value": -0.0011036087159219665,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +300 kHz"
+ },
+ "kerr.E2E22R.rt.rel_BF_vs_PT_gap+100kHz": {
+  "value": -0.008906083164569867,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +100 kHz"
+ },
+ "kerr.E2E22R.rt.rel_BF_vs_PT_gap+30kHz": {
+  "value": -0.08058386123683048,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of +30 kHz"
+ },
+ "kerr.E2E22R.rt.rel_BF_vs_PT_gap-30kHz": {
+  "value": -0.07184847161416441,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of -30 kHz"
+ },
+ "kerr.E2E22R.rt.rel_BF_vs_PT_gap-100kHz": {
+  "value": -0.005340326390963823,
+  "unit": "1",
+  "source": "out/verify_bem/kerr_validation.json",
+  "description": "E2E22R room temperature: brute force / PT - 1 with the zigzag frequencies shifted to a gap of -100 kHz"
+ },
+ "patch.white_check_max": {
+  "value": 6.439293542825908e-14,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "max over geometries of |Q(l = 0, recomputed from panel maps) / Q(stored) - 1| (consistency of the independent-panel tensor)"
+ },
+ "patch.ell0.k12.gain_conv_E2E23B2": {
+  "value": 8.244366111239595,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 0\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell0.k12.gain_conv_E2E23R": {
+  "value": 8.014592566407872,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 0\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell0.k12.gain_best_E2E23B2": {
+  "value": 4.340421638207337,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 0\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell0.k12.gain_best_E2E23R": {
+  "value": 4.219452475458055,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 0\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell0.k12.E2E23B2": {
+  "value": 3.868632334261544e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 0\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell0.k12.E2E23R": {
+  "value": 3.9795436947241634e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 0\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell0.k12.seed_conv": {
+  "value": 0.000318944213134316,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 0\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell0.k12.seed_best": {
+  "value": 0.00016791495493897365,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 0\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell0.rt.gain_conv_E2E23B2": {
+  "value": 4.2201262408658,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 0\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell0.rt.gain_conv_E2E23R": {
+  "value": 5.115305960592575,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 0\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell0.rt.gain_best_E2E23B2": {
+  "value": 3.4343696638194814,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 0\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell0.rt.gain_best_E2E23R": {
+  "value": 4.162873480441166,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 0\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell0.rt.E2E23B2": {
+  "value": 0.00027532792872653027,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 0\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell0.rt.E2E23R": {
+  "value": 0.00022714547786843595,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 0\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell0.rt.seed_conv": {
+  "value": 0.0011619186168620591,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 0\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell0.rt.seed_best": {
+  "value": 0.0009455778860206479,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 0\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell5.k12.gain_conv_E2E23B2": {
+  "value": 8.211073377047867,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 5\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell5.k12.gain_conv_E2E23R": {
+  "value": 7.988060103430178,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 5\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell5.k12.gain_best_E2E23B2": {
+  "value": 4.322938392235282,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 5\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell5.k12.gain_best_E2E23R": {
+  "value": 4.205527111367324,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 5\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell5.k12.E2E23B2": {
+  "value": 3.8844724004154544e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 5\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell5.k12.E2E23R": {
+  "value": 3.992920370896074e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 5\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell5.k12.seed_conv": {
+  "value": 0.0003189568791092856,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 5\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell5.k12.seed_best": {
+  "value": 0.00016792334873334312,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 5\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell5.rt.gain_conv_E2E23B2": {
+  "value": 4.021308930988181,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 5\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell5.rt.gain_conv_E2E23R": {
+  "value": 4.839895167418375,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 5\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell5.rt.gain_best_E2E23B2": {
+  "value": 3.272927721539283,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 5\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell5.rt.gain_best_E2E23R": {
+  "value": 3.939171880260141,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 5\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell5.rt.E2E23B2": {
+  "value": 0.00028930744567031997,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 5\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell5.rt.E2E23R": {
+  "value": 0.00024037599469246278,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 5\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell5.rt.seed_conv": {
+  "value": 0.0011633946150754358,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 5\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell5.rt.seed_best": {
+  "value": 0.0009468823589821103,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 5\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell10.k12.gain_conv_E2E23B2": {
+  "value": 8.139738081705183,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 10\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell10.k12.gain_conv_E2E23R": {
+  "value": 7.9268030081309995,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 10\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell10.k12.gain_best_E2E23B2": {
+  "value": 4.285362111136382,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 10\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell10.k12.gain_best_E2E23R": {
+  "value": 4.173257288196467,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 10\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell10.k12.E2E23B2": {
+  "value": 3.918589614268808e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 10\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell10.k12.E2E23R": {
+  "value": 4.0238533841600825e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 10\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell10.k12.seed_conv": {
+  "value": 0.0003189629310983824,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 10\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell10.k12.seed_best": {
+  "value": 0.00016792575462080083,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 10\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell10.rt.gain_conv_E2E23B2": {
+  "value": 3.6425609384562194,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 10\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell10.rt.gain_conv_E2E23R": {
+  "value": 4.292403554310941,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 10\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell10.rt.gain_best_E2E23B2": {
+  "value": 2.964695690798561,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 10\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell10.rt.gain_best_E2E23R": {
+  "value": 3.4936053330730092,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 10\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell10.rt.E2E23B2": {
+  "value": 0.00031958824117783415,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 10\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell10.rt.E2E23R": {
+  "value": 0.00027120461274782913,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 10\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell10.rt.seed_conv": {
+  "value": 0.0011641196437043042,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 10\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell10.rt.seed_best": {
+  "value": 0.000947481881449816,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 10\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell20.k12.gain_conv_E2E23B2": {
+  "value": 8.048598125268965,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 20\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell20.k12.gain_conv_E2E23R": {
+  "value": 7.825173306026489,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 20\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell20.k12.gain_best_E2E23B2": {
+  "value": 4.23727135039518,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 20\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell20.k12.gain_best_E2E23R": {
+  "value": 4.1196469429134455,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 20\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell20.k12.E2E23B2": {
+  "value": 3.9629796780436026e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 20\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell20.k12.E2E23R": {
+  "value": 4.0761309123487385e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 20\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell20.k12.seed_conv": {
+  "value": 0.00031896430807180746,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 20\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell20.k12.seed_best": {
+  "value": 0.00016792220251972474,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 20\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell20.rt.gain_conv_E2E23B2": {
+  "value": 3.240005737912091,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 20\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell20.rt.gain_conv_E2E23R": {
+  "value": 3.5927577807005697,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 20\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell20.rt.gain_best_E2E23B2": {
+  "value": 2.6367764317434017,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 20\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell20.rt.gain_best_E2E23R": {
+  "value": 2.9238525507114472,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 20\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell20.rt.E2E23B2": {
+  "value": 0.00035936191854543724,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 20\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell20.rt.E2E23R": {
+  "value": 0.00032407825663306327,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 20\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell20.rt.seed_conv": {
+  "value": 0.001164334678074314,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 20\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell20.rt.seed_best": {
+  "value": 0.000947557037286701,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 20\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell30.k12.gain_conv_E2E23B2": {
+  "value": 8.019114268518251,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 30\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell30.k12.gain_conv_E2E23R": {
+  "value": 7.768677607107745,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 30\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell30.k12.gain_best_E2E23B2": {
+  "value": 4.221657026456711,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 30\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell30.k12.gain_best_E2E23R": {
+  "value": 4.089814823449746,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 30\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell30.k12.E2E23B2": {
+  "value": 3.977567282337824e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 30\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell30.k12.E2E23R": {
+  "value": 4.1057909931290875e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 30\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell30.k12.seed_conv": {
+  "value": 0.0003189656654778661,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 30\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell30.k12.seed_best": {
+  "value": 0.00016791924865685798,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 30\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell30.rt.gain_conv_E2E23B2": {
+  "value": 3.1255999717104057,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 30\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell30.rt.gain_conv_E2E23R": {
+  "value": 3.2846663699261573,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 30\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell30.rt.gain_best_E2E23B2": {
+  "value": 2.543445989162096,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 30\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell30.rt.gain_best_E2E23R": {
+  "value": 2.672885711523918,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 30\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell30.rt.E2E23B2": {
+  "value": 0.00037258188316520056,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 30\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell30.rt.E2E23R": {
+  "value": 0.0003545388761986018,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 30\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell30.rt.seed_conv": {
+  "value": 0.0011645419234809606,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 30\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell30.rt.seed_best": {
+  "value": 0.00094764189637099,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 30\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell50.k12.gain_conv_E2E23B2": {
+  "value": 8.034392917097003,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 50\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell50.k12.gain_conv_E2E23R": {
+  "value": 7.758699675248323,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 50\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell50.k12.gain_best_E2E23B2": {
+  "value": 4.229621231096902,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 50\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell50.k12.gain_best_E2E23R": {
+  "value": 4.0844854378857285,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 50\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell50.k12.E2E23B2": {
+  "value": 3.970088778960554e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 50\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell50.k12.E2E23R": {
+  "value": 4.111159666056551e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 50\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell50.k12.seed_conv": {
+  "value": 0.00031897253165926966,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 50\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell50.k12.seed_best": {
+  "value": 0.00016791971788831137,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 50\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell50.rt.gain_conv_E2E23B2": {
+  "value": 3.18419962284216,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 50\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell50.rt.gain_conv_E2E23R": {
+  "value": 3.2353437025562832,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 50\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell50.rt.gain_best_E2E23B2": {
+  "value": 2.5910219999799002,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 50\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell50.rt.gain_best_E2E23R": {
+  "value": 2.632638560310291,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 50\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell50.rt.E2E23B2": {
+  "value": 0.00036599493797814033,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 50\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell50.rt.E2E23R": {
+  "value": 0.00036020931641708953,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 50\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell50.rt.seed_conv": {
+  "value": 0.0011654009434721342,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 50\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell50.rt.seed_best": {
+  "value": 0.0009483009361826406,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 50\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell100.k12.gain_conv_E2E23B2": {
+  "value": 8.12340147489866,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 100\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell100.k12.gain_conv_E2E23R": {
+  "value": 7.848690667286644,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 100\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell100.k12.gain_best_E2E23B2": {
+  "value": 4.27619326589537,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 100\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell100.k12.gain_best_E2E23R": {
+  "value": 4.13158432231317,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 100\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell100.k12.E2E23B2": {
+  "value": 3.926549540518164e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 100\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell100.k12.E2E23R": {
+  "value": 4.06398209342794e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 100\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell100.k12.seed_conv": {
+  "value": 0.0003189693832870791,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 100\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell100.k12.seed_best": {
+  "value": 0.00016790684703368332,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 100\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell100.rt.gain_conv_E2E23B2": {
+  "value": 3.5619212104783893,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 100\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell100.rt.gain_conv_E2E23R": {
+  "value": 3.734271307570595,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 100\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell100.rt.gain_best_E2E23B2": {
+  "value": 2.897486275841145,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 100\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell100.rt.gain_best_E2E23R": {
+  "value": 3.0376864687863123,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 100\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell100.rt.E2E23B2": {
+  "value": 0.0003271144896709784,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 100\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell100.rt.E2E23R": {
+  "value": 0.0003120169754810578,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 100\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell100.rt.seed_conv": {
+  "value": 0.0011651560390138719,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 100\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell100.rt.seed_best": {
+  "value": 0.0009478097444504397,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 100\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell200.k12.gain_conv_E2E23B2": {
+  "value": 8.184816955092707,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 200\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell200.k12.gain_conv_E2E23R": {
+  "value": 7.882709948918688,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 200\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell200.k12.gain_best_E2E23B2": {
+  "value": 4.308230422130864,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 200\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell200.k12.gain_best_E2E23R": {
+  "value": 4.149210788352989,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 200\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell200.k12.E2E23B2": {
+  "value": 3.896929110289305e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 200\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell200.k12.E2E23R": {
+  "value": 4.046279980029651e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 200\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell200.k12.seed_conv": {
+  "value": 0.0003189565145469024,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 200\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell200.k12.seed_best": {
+  "value": 0.00016788868545835744,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"ell 200\": r_lin of the seed at its certified best point"
+ },
+ "patch.ell200.rt.gain_conv_E2E23B2": {
+  "value": 3.8687486309182355,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 200\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell200.rt.gain_conv_E2E23R": {
+  "value": 3.9565485382730294,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 200\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell200.rt.gain_best_E2E23B2": {
+  "value": 3.145917181802893,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 200\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ell200.rt.gain_best_E2E23R": {
+  "value": 3.2173126803113057,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 200\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ell200.rt.E2E23B2": {
+  "value": 0.0003008100842237452,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 200\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ell200.rt.E2E23R": {
+  "value": 0.00029413479709640455,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 200\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ell200.rt.seed_conv": {
+  "value": 0.0011637586015070134,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 200\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ell200.rt.seed_best": {
+  "value": 0.0009463236124190554,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"ell 200\": r_lin of the seed at its certified best point"
+ },
+ "patch.alpha0.k12.gain_conv_E2E23B2": {
+  "value": 8.171280058922246,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 0\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.alpha0.k12.gain_conv_E2E23R": {
+  "value": 7.970930754952755,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 0\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.alpha0.k12.gain_best_E2E23B2": {
+  "value": 4.283304189435849,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 0\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.alpha0.k12.gain_best_E2E23R": {
+  "value": 4.178283065835262,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 0\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.alpha0.k12.E2E23B2": {
+  "value": 3.899469593417694e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 0\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.alpha0.k12.E2E23R": {
+  "value": 3.997482741807673e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 0\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.alpha0.k12.seed_conv": {
+  "value": 0.0003186365812906764,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 0\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.alpha0.k12.seed_best": {
+  "value": 0.00016702614446063713,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 0\": r_lin of the seed at its certified best point"
+ },
+ "patch.alpha0.rt.gain_conv_E2E23B2": {
+  "value": 3.2253274833940497,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 0\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.alpha0.rt.gain_conv_E2E23R": {
+  "value": 4.0829388362006815,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 0\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.alpha0.rt.gain_best_E2E23B2": {
+  "value": 2.815598484979082,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 0\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.alpha0.rt.gain_best_E2E23R": {
+  "value": 3.564263306798108,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 0\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.alpha0.rt.E2E23B2": {
+  "value": 0.00039139016933700186,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 0\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.alpha0.rt.E2E23R": {
+  "value": 0.0003091796180487374,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 0\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.alpha0.rt.seed_conv": {
+  "value": 0.001262361469892883,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 0\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.alpha0.rt.seed_best": {
+  "value": 0.0011019975678209688,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 0\": r_lin of the seed at its certified best point"
+ },
+ "patch.alpha2.k12.gain_conv_E2E23B2": {
+  "value": 5.006258374035273,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 2\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.alpha2.k12.gain_conv_E2E23R": {
+  "value": 5.34133684251363,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 2\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.alpha2.k12.gain_best_E2E23B2": {
+  "value": 4.766225416522359,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 2\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.alpha2.k12.gain_best_E2E23R": {
+  "value": 5.085238019082787,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 2\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.alpha2.k12.E2E23B2": {
+  "value": 8.458491644397248e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 2\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.alpha2.k12.E2E23R": {
+  "value": 7.927864479436835e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 2\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.alpha2.k12.seed_conv": {
+  "value": 0.0004234539462647111,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 2\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.alpha2.k12.seed_best": {
+  "value": 0.0004031507786096817,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"alpha 2\": r_lin of the seed at its certified best point"
+ },
+ "patch.alpha2.rt.gain_conv_E2E23B2": {
+  "value": 4.960086294614303,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 2\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.alpha2.rt.gain_conv_E2E23R": {
+  "value": 4.8450621896498305,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 2\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.alpha2.rt.gain_best_E2E23B2": {
+  "value": 6.141040345763954,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 2\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.alpha2.rt.gain_best_E2E23R": {
+  "value": 5.99862998687782,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 2\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.alpha2.rt.E2E23B2": {
+  "value": 0.0023331512687212717,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 2\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.alpha2.rt.E2E23R": {
+  "value": 0.0023885414011750278,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 2\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.alpha2.rt.seed_conv": {
+  "value": 0.011572631631246354,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 2\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.alpha2.rt.seed_best": {
+  "value": 0.014327976073987685,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"alpha 2\": r_lin of the seed at its certified best point"
+ },
+ "patch.ampx0.1.k12.gain_conv_E2E23B2": {
+  "value": 8.45537347014193,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x0.1\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ampx0.1.k12.gain_conv_E2E23R": {
+  "value": 8.110320385795164,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x0.1\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ampx0.1.k12.gain_best_E2E23B2": {
+  "value": 4.39790756624859,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x0.1\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ampx0.1.k12.gain_best_E2E23R": {
+  "value": 4.218434527504083,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x0.1\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ampx0.1.k12.E2E23B2": {
+  "value": 3.68890172599767e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x0.1\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ampx0.1.k12.E2E23R": {
+  "value": 3.8458458241170205e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x0.1\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ampx0.1.k12.seed_conv": {
+  "value": 0.00031191041787961474,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x0.1\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ampx0.1.k12.seed_best": {
+  "value": 0.00016223448811912637,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x0.1\": r_lin of the seed at its certified best point"
+ },
+ "patch.ampx0.1.rt.gain_conv_E2E23B2": {
+  "value": 3.3373634590891137,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x0.1\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ampx0.1.rt.gain_conv_E2E23R": {
+  "value": 4.08124237106178,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x0.1\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ampx0.1.rt.gain_best_E2E23B2": {
+  "value": 2.3452096154004205,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x0.1\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ampx0.1.rt.gain_best_E2E23R": {
+  "value": 2.86794320388648,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x0.1\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ampx0.1.rt.E2E23B2": {
+  "value": 0.0001201690444855936,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x0.1\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ampx0.1.rt.E2E23R": {
+  "value": 9.826610172028015e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x0.1\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ampx0.1.rt.seed_conv": {
+  "value": 0.00040104777797987423,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x0.1\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ampx0.1.rt.seed_best": {
+  "value": 0.000281821598601095,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x0.1\": r_lin of the seed at its certified best point"
+ },
+ "patch.ampx10.k12.gain_conv_E2E23B2": {
+  "value": 6.864152943342423,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x10\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ampx10.k12.gain_conv_E2E23R": {
+  "value": 7.319683948517338,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x10\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ampx10.k12.gain_best_E2E23B2": {
+  "value": 3.999317969872188,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x10\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ampx10.k12.gain_best_E2E23R": {
+  "value": 4.264727751656984,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x10\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ampx10.k12.E2E23B2": {
+  "value": 5.678848161801232e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x10\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ampx10.k12.E2E23R": {
+  "value": 5.3254324365355216e-05,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x10\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ampx10.k12.seed_conv": {
+  "value": 0.00038980482324622634,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x10\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ampx10.k12.seed_best": {
+  "value": 0.0002271151950166731,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K, surface-noise variant \"amp x10\": r_lin of the seed at its certified best point"
+ },
+ "patch.ampx10.rt.gain_conv_E2E23B2": {
+  "value": 6.411775211843179,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x10\": r(seed, conventional point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ampx10.rt.gain_conv_E2E23R": {
+  "value": 7.54296796155064,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x10\": r(seed, conventional point) / r(E2E23R, certified best point)"
+ },
+ "patch.ampx10.rt.gain_best_E2E23B2": {
+  "value": 7.3822282276780795,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x10\": r(seed, certified best point) / r(E2E23B2, certified best point)"
+ },
+ "patch.ampx10.rt.gain_best_E2E23R": {
+  "value": 8.684632440541094,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x10\": r(seed, certified best point) / r(E2E23R, certified best point)"
+ },
+ "patch.ampx10.rt.E2E23B2": {
+  "value": 0.002182810101555609,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x10\": r_lin of E2E23B2 at its certified best point"
+ },
+ "patch.ampx10.rt.E2E23R": {
+  "value": 0.001855461639590206,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x10\": r_lin of E2E23R at its certified best point"
+ },
+ "patch.ampx10.rt.seed_conv": {
+  "value": 0.013995687701315145,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x10\": r_lin of the seed at its conventional operating point"
+ },
+ "patch.ampx10.rt.seed_best": {
+  "value": 0.01611400234736467,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature, surface-noise variant \"amp x10\": r_lin of the seed at its certified best point"
+ },
+ "patch.Q11_ratio.E2E23B2.ell0um": {
+  "value": 0.803985389651304,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23B2) / Q11(calibration geometry) for patch correlation length 0 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23R.ell0um": {
+  "value": 0.572865032768932,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23R) / Q11(calibration geometry) for patch correlation length 0 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.seed.ell0um": {
+  "value": 0.998345010438541,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(seed) / Q11(calibration geometry) for patch correlation length 0 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23B2.ell5um": {
+  "value": 0.8677481727899203,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23B2) / Q11(calibration geometry) for patch correlation length 5 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23R.ell5um": {
+  "value": 0.6244430708891624,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23R) / Q11(calibration geometry) for patch correlation length 5 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.seed.ell5um": {
+  "value": 1.0000416681893498,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(seed) / Q11(calibration geometry) for patch correlation length 5 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23B2.ell10um": {
+  "value": 1.0051080659104896,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23B2) / Q11(calibration geometry) for patch correlation length 10 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23R.ell10um": {
+  "value": 0.7437048026990839,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23R) / Q11(calibration geometry) for patch correlation length 10 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.seed.ell10um": {
+  "value": 1.0009080242971122,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(seed) / Q11(calibration geometry) for patch correlation length 10 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23B2.ell20um": {
+  "value": 1.1840191804533258,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23B2) / Q11(calibration geometry) for patch correlation length 20 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23R.ell20um": {
+  "value": 0.9453928738902648,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23R) / Q11(calibration geometry) for patch correlation length 20 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.seed.ell20um": {
+  "value": 1.0012498587824952,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(seed) / Q11(calibration geometry) for patch correlation length 20 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23B2.ell30um": {
+  "value": 1.2432090278748427,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23B2) / Q11(calibration geometry) for patch correlation length 30 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23R.ell30um": {
+  "value": 1.0600349531136333,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23R) / Q11(calibration geometry) for patch correlation length 30 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.seed.ell30um": {
+  "value": 1.0015545018994918,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(seed) / Q11(calibration geometry) for patch correlation length 30 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23B2.ell50um": {
+  "value": 1.214060977400056,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23B2) / Q11(calibration geometry) for patch correlation length 50 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23R.ell50um": {
+  "value": 1.081352292222315,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23R) / Q11(calibration geometry) for patch correlation length 50 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.seed.ell50um": {
+  "value": 1.0025687438212305,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(seed) / Q11(calibration geometry) for patch correlation length 50 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23B2.ell100um": {
+  "value": 1.0398625008996056,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23B2) / Q11(calibration geometry) for patch correlation length 100 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23R.ell100um": {
+  "value": 0.8999365310127752,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23R) / Q11(calibration geometry) for patch correlation length 100 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.seed.ell100um": {
+  "value": 1.0026625805649256,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(seed) / Q11(calibration geometry) for patch correlation length 100 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23B2.ell200um": {
+  "value": 0.920959122116383,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23B2) / Q11(calibration geometry) for patch correlation length 200 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.E2E23R.ell200um": {
+  "value": 0.8318764046134529,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(E2E23R) / Q11(calibration geometry) for patch correlation length 200 um (a1 surface-noise element)"
+ },
+ "patch.Q11_ratio.seed.ell200um": {
+  "value": 1.0014143924102599,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "Q11(seed) / Q11(calibration geometry) for patch correlation length 200 um (a1 surface-noise element)"
+ },
+ "patch.range.k12.gain_conv_E2E23B2.min": {
+  "value": 5.006258374035273,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K: minimum of gain_conv_E2E23B2 over all surface-noise variants"
+ },
+ "patch.range.k12.gain_conv_E2E23B2.max": {
+  "value": 8.45537347014193,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K: maximum of gain_conv_E2E23B2 over all surface-noise variants"
+ },
+ "patch.range.k12.gain_conv_E2E23R.min": {
+  "value": 5.34133684251363,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K: minimum of gain_conv_E2E23R over all surface-noise variants"
+ },
+ "patch.range.k12.gain_conv_E2E23R.max": {
+  "value": 8.110320385795164,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K: maximum of gain_conv_E2E23R over all surface-noise variants"
+ },
+ "patch.range.k12.gain_best_E2E23B2.min": {
+  "value": 3.999317969872188,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K: minimum of gain_best_E2E23B2 over all surface-noise variants"
+ },
+ "patch.range.k12.gain_best_E2E23B2.max": {
+  "value": 4.766225416522359,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K: maximum of gain_best_E2E23B2 over all surface-noise variants"
+ },
+ "patch.range.k12.gain_best_E2E23R.min": {
+  "value": 4.0844854378857285,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K: minimum of gain_best_E2E23R over all surface-noise variants"
+ },
+ "patch.range.k12.gain_best_E2E23R.max": {
+  "value": 5.085238019082787,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "12 K: maximum of gain_best_E2E23R over all surface-noise variants"
+ },
+ "patch.range.rt.gain_conv_E2E23B2.min": {
+  "value": 3.1255999717104057,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature: minimum of gain_conv_E2E23B2 over all surface-noise variants"
+ },
+ "patch.range.rt.gain_conv_E2E23B2.max": {
+  "value": 6.411775211843179,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature: maximum of gain_conv_E2E23B2 over all surface-noise variants"
+ },
+ "patch.range.rt.gain_conv_E2E23R.min": {
+  "value": 3.2353437025562832,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature: minimum of gain_conv_E2E23R over all surface-noise variants"
+ },
+ "patch.range.rt.gain_conv_E2E23R.max": {
+  "value": 7.54296796155064,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature: maximum of gain_conv_E2E23R over all surface-noise variants"
+ },
+ "patch.range.rt.gain_best_E2E23B2.min": {
+  "value": 2.3452096154004205,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature: minimum of gain_best_E2E23B2 over all surface-noise variants"
+ },
+ "patch.range.rt.gain_best_E2E23B2.max": {
+  "value": 7.3822282276780795,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature: maximum of gain_best_E2E23B2 over all surface-noise variants"
+ },
+ "patch.range.rt.gain_best_E2E23R.min": {
+  "value": 2.632638560310291,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature: minimum of gain_best_E2E23R over all surface-noise variants"
+ },
+ "patch.range.rt.gain_best_E2E23R.max": {
+  "value": 8.684632440541094,
+  "unit": "1",
+  "source": "out/verify_bem/patch_corr_e2e23.json",
+  "description": "room temperature: maximum of gain_best_E2E23R over all surface-noise variants"
+ }
+}

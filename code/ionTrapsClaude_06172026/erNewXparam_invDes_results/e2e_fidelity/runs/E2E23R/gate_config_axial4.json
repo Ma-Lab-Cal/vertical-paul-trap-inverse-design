@@ -1,0 +1,88 @@
+{
+ "mode_ids": [
+  "axial_1",
+  "axial_2",
+  "axial_3",
+  "axial_4"
+ ],
+ "gate_mode_id": "axial_4",
+ "detuning_convention": "mode_minus_beatnote",
+ "reported_total_gate_duration_s": 2.5e-05,
+ "effective_ms_duration_s": 1.594085e-05,
+ "ramp_duration_s": 1.5e-06,
+ "delta_k_ms_per_m": [
+  [
+   0.0,
+   0.0,
+   23592924.341977127
+  ],
+  [
+   0.0,
+   0.0,
+   23592924.341977127
+  ]
+ ],
+ "delta_k_position_per_m": [
+  [
+   0.0,
+   0.0,
+   23592924.341977127
+  ],
+  [
+   0.0,
+   0.0,
+   23592924.341977127
+  ]
+ ],
+ "gate_detuning_domain_Hz": [
+  1.0,
+  1000000.0
+ ],
+ "drive_cap_rad_s": 15639483.299463378,
+ "thermal_mean_occupations": {
+  "axial_1": 0.5284,
+  "axial_2": 0.09341,
+  "axial_3": 0.3584,
+  "axial_4": 0.7473
+ },
+ "heating_rates_per_s": {
+  "axial_1": 0.0,
+  "axial_2": 100.0,
+  "axial_3": 0.0,
+  "axial_4": 0.0
+ },
+ "laser_phase_mean_rad": [
+  0.0163884,
+  0.0163884
+ ],
+ "laser_phase_covariance_rad2": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "spontaneous_event_probability": 0.002,
+ "effective_spectator": {
+  "average_infidelity": 0.0008349172770344415,
+  "provenance": "Editable effective value adopted from the supplied fixed reference calculation.",
+  "applicability": "User-selected independent direct-spectator proxy for this example; not a prediction from the TRAP21 geometry."
+ },
+ "position_noise": {
+  "assume_gaussian": true,
+  "assume_gate_quasistatic": true,
+  "position_only_model_asserted": true
+ },
+ "confinement_noise": null,
+ "acknowledge_effective_approximation": true,
+ "description": "E2E6 (2026-10-03): E2E4/E2E5 axial_4 gate config. The loop runs with --spectator direct: all modes driven (GGI pino_semianalytic direct route), so effective_spectator below is NOT used. | 10/25 Moore-laser copy (make_cfg_moore.py): drive_cap_rad_s = Omega0/2 = 3.90987e+06 (compared with s D = Omega/2; Omega0 = 2pi x 1.2446 MHz per tone at Delta0 = -15.3 THz), delta_k = sqrt2 2pi / 376.63 nm. | 10/27 E2E20 copy (make_cfg_e2e20.py): w0 10 um at the same 0.67 W -> drive cap x4 = 1.563948e+07 rad/s on s D (Omega0 = 2pi x 4.978 MHz per tone at Delta0 = -15.3 THz).",
+ "execution": {
+  "per_sector_seconds": 290.0,
+  "total_compute_seconds": 1800.0,
+  "max_nonlinear_sectors": 24,
+  "max_rss_bytes": 1073741824
+ }
+}

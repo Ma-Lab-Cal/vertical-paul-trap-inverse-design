@@ -1,0 +1,151 @@
+{
+ "doc": "autograd (one forward + one backward of the objective) vs central finite differences of J = ln r at the certified point of each\n    design in its own environment: ln a2, ln T, ln tau, ln t_w (t_w = 6 us is the top node of the wrapper-filter table: one-sided from\n    below), random directions of C and Q (elementwise relative), the pure-c22 direction (moves Omega_rf).",
+ "designs": {
+  "E2E22": {
+   "env": "k12",
+   "point": "best@k12",
+   "J": -10.13567646105998,
+   "rows": [
+    {
+     "name": "ln a2",
+     "h": 0.0001,
+     "autograd": 0.41368936208712725,
+     "fd": 0.41368309226186284,
+     "rel": 1.5156107130544099e-05
+    },
+    {
+     "name": "ln T",
+     "h": 0.0001,
+     "autograd": 0.7599474648849578,
+     "fd": 0.7598690382248918,
+     "rel": 0.00010321075885546925
+    },
+    {
+     "name": "ln tau (ramp)",
+     "h": 0.0001,
+     "autograd": -0.02612527560764985,
+     "fd": -0.02612504875543209,
+     "rel": 8.683322273742125e-06
+    },
+    {
+     "name": "ln t_w (one-sided below the 6-us node)",
+     "h": 0.0001,
+     "autograd": -0.004684094609281191,
+     "fd": -0.004684180066050203,
+     "rel": 1.8243698535680892e-05
+    },
+    {
+     "name": "t_gap (one-sided above the 0 bound; per s)",
+     "h": 1e-08,
+     "autograd": 780.7756050475095,
+     "fd": 780.7725570074808,
+     "rel": 3.903877001515635e-06
+    },
+    {
+     "name": "multipoles C, random direction",
+     "h": 1e-05,
+     "autograd": 0.04072318907988874,
+     "fd": 0.04072253467768405,
+     "rel": 1.6069780770486843e-05
+    },
+    {
+     "name": "noise tensor Q, random direction",
+     "h": 1e-05,
+     "autograd": -0.029462800847644622,
+     "fd": -0.029462783324163407,
+     "rel": 5.947666594122117e-07
+    },
+    {
+     "name": "ln c22 (RF strength, moves Omega_rf)",
+     "h": 0.0001,
+     "autograd": -0.198192931183071,
+     "fd": -0.19819293362033363,
+     "rel": 1.2297424520577907e-08
+    }
+   ],
+   "max_rel": 0.00010321075885546925,
+   "done": true,
+   "scalars": {
+    "dJ_dlnVoOm": -0.3963859026380975,
+    "dJ_dlntw": -0.004684094609281191,
+    "dJ_dtgap": 780.7756050475095,
+    "dJ_dlna2": 0.41368936208712725,
+    "dJ_dlnT": 0.7599474648849578,
+    "dJ_dlntau": -0.02612527560764985
+   }
+  },
+  "E2E22R": {
+   "env": "rt",
+   "point": "best@rt",
+   "J": -8.43892727002684,
+   "rows": [
+    {
+     "name": "ln a2",
+     "h": 0.0001,
+     "autograd": -0.6282968790498336,
+     "fd": -0.6282961062797909,
+     "rel": 1.229945617837184e-06
+    },
+    {
+     "name": "ln T",
+     "h": 0.0001,
+     "autograd": -0.7940148670665099,
+     "fd": -0.795561811148815,
+     "rel": 0.0019444674953303916
+    },
+    {
+     "name": "ln tau (ramp)",
+     "h": 0.0001,
+     "autograd": 0.49919609891503075,
+     "fd": 0.499107010814015,
+     "rel": 0.00017849499022357682
+    },
+    {
+     "name": "ln t_w (one-sided below the 6-us node)",
+     "h": 0.0001,
+     "autograd": -0.03400964390585693,
+     "fd": -0.034007965545868046,
+     "rel": 4.935196686847554e-05
+    },
+    {
+     "name": "t_gap (one-sided above the 0 bound; per s)",
+     "h": 1e-08,
+     "autograd": 8704.077666925603,
+     "fd": 8703.698883927302,
+     "rel": 4.35197728405628e-05
+    },
+    {
+     "name": "multipoles C, random direction",
+     "h": 1e-05,
+     "autograd": 0.09723549639316131,
+     "fd": 0.09723551039897414,
+     "rel": 1.4404010192866922e-07
+    },
+    {
+     "name": "noise tensor Q, random direction",
+     "h": 1e-05,
+     "autograd": -0.4225551124448024,
+     "fd": -0.4225550770620145,
+     "rel": 8.373532787210789e-08
+    },
+    {
+     "name": "ln c22 (RF strength, moves Omega_rf)",
+     "h": 0.0001,
+     "autograd": -0.5253215880222535,
+     "fd": -0.5253216856804244,
+     "rel": 1.8590165520555556e-07
+    }
+   ],
+   "max_rel": 0.0019444674953303916,
+   "done": true,
+   "scalars": {
+    "dJ_dlnVoOm": -1.0506436515687245,
+    "dJ_dlntw": -0.03400964390585693,
+    "dJ_dtgap": 8704.077666925603,
+    "dJ_dlna2": -0.6282968790498336,
+    "dJ_dlnT": -0.7940148670665099,
+    "dJ_dlntau": 0.49919609891503075
+   }
+  }
+ }
+}

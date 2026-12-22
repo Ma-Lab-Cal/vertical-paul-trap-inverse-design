@@ -1,0 +1,191 @@
+{
+ "doc": "electrode22.py -- axial field per volt of every DC electrode and the bias at the final operating points (2026-11-06, SI table\ntab_elec, reviewer item 2.1).  Writes out/verify_eval/electrode_field.json.\n\nFor the starting trap (conventional a2 = C2ref, T = 15.94 us, 12 K) and each design at its final point in its own environment\n(cryogenic design at 12 K, room-temperature design at RT), on the higher-resolution mesh (si22.load):\n  C_1e   axial field at the ion per volt on electrode e (V/m per V) = 1e6 * C11[I10, e], C11 = the 81 x 10 matrix C plus the common\n         electrode (policy.c11: equal potentials on all electrodes give a uniform potential); I10 = row of the axial coefficient a1\n  V_g    bias of the four symmetric groups (OUT pads, IN pads, blade-pedestal pairs TOW, common GND) from the objective's own policy\n         (si22.evaluate -> v_e2e_*)\n  share  C_1e^2 / sum_e C_1e^2: the DAC position error r_pos_dac = 0.8 g0^2 S_V0 sum_e C_1e^2 * (filter integral) splits exactly in\n         these proportions, because every electrode carries the same independent white noise S_V0 behind the same filter\n  r_pos_dac  the position channel from the DC-voltage noise (objective output)\nRun with cwd /home/openam/Desktop/Nate/ionTrapsSurrogate and /bin/python3 (si22 convention).",
+ "points": {
+  "seed": {
+   "name": "seed",
+   "env": "k12",
+   "a2_C2ref": 1.0,
+   "T_us": 15.940849999999998,
+   "r": 0.0002544457258691076,
+   "r_pos_dac": 0.0001549421479222525,
+   "sum_C1e2": 768197.3370441606,
+   "sum_C1e2_10": 757984.039067156,
+   "groups": {
+    "OUT": {
+     "label": "outer pads",
+     "n": 4,
+     "C1e": [
+      -55.29922963419841,
+      -55.29922963419841,
+      -55.29922963419841,
+      -55.29922963419841
+     ],
+     "V": -2.808921228641387,
+     "share": 0.01592301691595172,
+     "field_bias": 621.3247201880591
+    },
+    "IN": {
+     "label": "inner pads",
+     "n": 4,
+     "C1e": [
+      -192.6714556435574,
+      -192.6714556435574,
+      -192.6714556435574,
+      -192.6714556435574
+     ],
+     "V": -11.999987554664315,
+     "share": 0.1932955923156151,
+     "field_bias": 9248.220279446987
+    },
+    "TOW": {
+     "label": "blade-pedestal pairs",
+     "n": 2,
+     "C1e": [
+      546.4718019236599,
+      546.4718019236599
+     ],
+     "V": -7.920641665614082,
+     "share": 0.7774862418730948,
+     "field_bias": -8656.814646799492
+    },
+    "GND": {
+     "label": "common electrode",
+     "n": 1,
+     "C1e": [
+      -101.06086273629629
+     ],
+     "V": 12.0,
+     "share": 0.013295148895338331,
+     "field_bias": -1212.7303528355555
+    }
+   },
+   "Ez_check": -1.7053025658242404e-12,
+   "r_cert": 0.0002544457258691076,
+   "r_pos_dac_cert": 0.0001549421479222525
+  },
+  "E2E22": {
+   "name": "E2E22",
+   "env": "k12",
+   "a2_C2ref": 1.56,
+   "T_us": 19.75,
+   "r": 3.96398171586427e-05,
+   "r_pos_dac": 7.527631925591405e-08,
+   "sum_C1e2": 1163.1584991404445,
+   "sum_C1e2_10": 1161.8122287843412,
+   "groups": {
+    "OUT": {
+     "label": "outer pads",
+     "n": 4,
+     "C1e": [
+      10.360912973061838,
+      10.360912973061838,
+      10.360912973061838,
+      10.360912973061838
+     ],
+     "V": 11.999984686871818,
+     "share": 0.36916213126479297,
+     "field_bias": 497.32318807501446
+    },
+    "IN": {
+     "label": "inner pads",
+     "n": 4,
+     "C1e": [
+      -12.9184616103963,
+      -12.9184616103963,
+      -12.9184616103963,
+      -12.9184616103963
+     ],
+     "V": 6.879950368494758,
+     "share": 0.5739085447171972,
+     "field_bias": -355.5134988673256
+    },
+    "TOW": {
+     "label": "blade-pedestal pairs",
+     "n": 2,
+     "C1e": [
+      5.695241729977969,
+      5.695241729977969
+     ],
+     "V": -12.0,
+     "share": 0.055771897616450336,
+     "field_bias": -136.68580151947126
+    },
+    "GND": {
+     "label": "common electrode",
+     "n": 1,
+     "C1e": [
+      -1.1602889106180947
+     ],
+     "V": 4.416044694840748,
+     "share": 0.0011574264015593724,
+     "field_bias": -5.123887688217588
+    }
+   },
+   "Ez_check": 5.329070518200751e-15,
+   "r_cert": 3.96398171586427e-05,
+   "r_pos_dac_cert": 7.527631925591405e-08
+  },
+  "E2E22R": {
+   "name": "E2E22R",
+   "env": "rt",
+   "a2_C2ref": 1.7655218730659088,
+   "T_us": 17.049722879777214,
+   "r": 0.0002162820381076656,
+   "r_pos_dac": 2.7293041367454883e-07,
+   "sum_C1e2": 5249.050809680179,
+   "sum_C1e2_10": 5182.8435623489495,
+   "groups": {
+    "OUT": {
+     "label": "outer pads",
+     "n": 4,
+     "C1e": [
+      28.170893690995097,
+      28.170893690995097,
+      28.170893690995097,
+      28.170893690995097
+     ],
+     "V": 1.107137660297048,
+     "share": 0.6047563874869033,
+     "field_bias": 124.75622931810072
+    },
+    "IN": {
+     "label": "inner pads",
+     "n": 4,
+     "C1e": [
+      -13.479271566489412,
+      -13.479271566489412,
+      -13.479271566489412,
+      -13.479271566489412
+     ],
+     "V": 12.0,
+     "share": 0.13845608933950498,
+     "field_bias": -647.0050351914917
+    },
+    "TOW": {
+     "label": "blade-pedestal pairs",
+     "n": 2,
+     "C1e": [
+      -25.31485244968732,
+      -25.31485244968732
+     ],
+     "V": -11.999902620681299,
+     "share": 0.2441743384794883,
+     "field_bias": 607.5515285063265
+    },
+    "GND": {
+     "label": "common electrode",
+     "n": 1,
+     "C1e": [
+      -8.136783598648112
+     ],
+     "V": 10.483592392343843,
+     "share": 0.012613184694103366,
+     "field_bias": -85.3027226329355
+    }
+   },
+   "Ez_check": -5.684341886080802e-14,
+   "r_cert": 0.0002162820381076656,
+   "r_pos_dac_cert": 2.7293041367454883e-07
+  }
+ }
+}

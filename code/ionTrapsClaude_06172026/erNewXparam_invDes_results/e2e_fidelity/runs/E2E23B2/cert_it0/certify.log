@@ -1,0 +1,23 @@
+[tipmargin40] drc40 piece threshold 25 um2 (rule 30 um2; STL wall margin)
+[crumb40] drc40 width scan ignores eroded pieces < 0.001 um2
+[cert40] E2E23 closure convention: drc40 ground + check, flush pedestal, junction narrowing, printable closure
+[ring_clean] degenerate interior rings (area < 1 um2 or width < 0.1 um) and parts < 0.01 um2 dropped from the flush pedestal / fill / ground and the junction-narrowed tops; coincident-panel guard 50 nm
+[tiny-accept] rich_mesher guard relaxed for pieces < 100 um2 with <= 5000 triangles
+[v6] wrap objective installed: E2E22: model of the cryogenic design of record E2E21 it 199 (cfg/E2E21_12K.json); Omega_rf designable (corner of q_Ba = 0.4 and V_rf = 150 V) | base name: E2E21 (S_E pin removed, BEM Q00 in the loop): E2E20 pruned 12K: wrapped MS, designable wrappers, revised MDDH (DAC 200 nV/rtHz, path mismatch 1 mm, GHz ref -130 dBc/Hz), Moore 2023 laser at w0 10 um (213 kW/cm^2 per path, Delta0 -15.3 THz, eta_M 0.0402), audit 10/25 fixes (S_E pinned to the seed, radial n 0.3, wrapper SE x1.5, laser FM 3.8e3 Hz^2/Hz); s = 1, wrap table md5 78bfc5ad
+[E2E20] objective installed: s = 1, RWA residual off, drops ['freq_hold']
+[E2E22] objective installed: Omega_rf corner (corner of q_Ba = q_max and V_rf = 150.0 V, bounds [1e+07, 1e+09] Hz)
+[E2E22 certify] E2E23B2 it 0: objective E2E22 v1.0; design environment k12 (/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/e2e_fidelity/E2E20_2026-10-27/cfg/E2E22_12K.json); wrapper timing t_w 2.04 us, t_gap 0.10 us; T <= 100 us; C22 floor 0.56550; heads >= 600 V/m; ZZ >= 0.25
+[E2E16 certify] junction narrowing on the closure; bias-cancellation noise {'k12': 0.0, 'rt': 0.0} V/m
+    [junction] 6 junctions per sector (24 in the cell): widest disk 13.34 -> 11.79 um; added OUT 20.3 IN 53.2 RF 36.0 um2 per copy, ground 143.6 um2 (3.7s)
+[print closure] trim OUT 32, IN 65, RF 335 um2, regrow OUT 34, IN 304, RF 22 um2; widest gap 22.7 um, trench > 15 um 2218 um2; min separation 9.47 um ('IN0', 'OUT0'); junction fill {'OUT': 0.0, 'IN': 0.0, 'RF': 0.0} um2; bridges {'OUT': [], 'IN': [], 'RF': []}
+[cert40] printable closure: drc40 FAIL (unsupported 0, thin neck 1, splits [], narrowest pad 40.0 um, other 40.0 um); widest gap 22.7 um, trench > 15 um 2218 um2, min separation 9.47 um
+E2E23B2 it 0: closure (205s) trench 111807 um2, < 8 um 48, > 12 um 5183; ion height 181.0 um
+[ring_clean] fine mesh: 0 degenerate ring(s), 0 zero-area part(s) dropped before build_variant (longest so far 1.194 um)
+E2E23B2 it 0: MESH DRC FAIL: widest trench 21.6 um at [-37.624999999999964, -38.87499999999999], > 12 um 4747 um2, < 8 um 113 um2; exported metal missing from the mesh 39 um2 (largest patches []); closure passes [{'stage': 'A: closure ground the mesher would not build', 'um2': 2365.5, 'at_um': [(107, -331.9, -396.1), (107, 331.9, 396.1), (107, -396.1, 331.9), (107, 396.1, -331.9)]}, {'stage': 'B: pad / pedestal growth into the released ground', 'um2': {'OUT0': 204.4, 'IN0': 190.3, 'RF0': 124.1}}, {'stage': 'final mesher ground vs stage-B ground', 'lost_um2': 1545.4, 'gained_um2': 0.0, 'lost_at': [(76, 11.6, -366.6), (76, -11.6, 366.6), (76, -366.6, -11.6)]}]
+[ring_clean] fine mesh N 32814: no coincident opposite panels
+E2E23B2 it 0: fine BEM N=32814 at z 181.0 um (18s)
+/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/e2e/torchphys/trap.py:78: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  if float(lam[0]) <= 0:
+/home/openam/Desktop/Nate/ionTrapsClaude_06172026/erNewXparam_invDes_results/codesign/e2e/torchphys/gate.py:248: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  self.S = torch.sparse_coo_tensor(np.vstack([r, c]), S[r, c], S.shape, dtype=RT).coalesce()
